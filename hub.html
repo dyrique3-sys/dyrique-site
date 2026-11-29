@@ -145,11 +145,12 @@ section{padding:48px 22px}
 .pil .pio{font-size:21px;width:26px;text-align:center;flex-shrink:0;line-height:1.2}
 .pil b{font-family:'Fraunces',serif;font-size:16px;display:block}
 .pil span{font-size:13px;color:var(--muted);font-weight:300}
-/* hub feature image (car / speaking) */
-.fimg{margin-top:18px;position:relative;height:230px;overflow:hidden;border:1px solid var(--line);background:#000}
-.fimg img{width:100%;height:100%;object-fit:cover;transition:.5s}
-.fimg:hover img{transform:scale(1.04)}
-.fimg .badge{position:absolute;top:12px;left:12px;background:var(--gold);color:var(--midnight);font-size:10px;font-weight:800;letter-spacing:1px;text-transform:uppercase;padding:5px 11px}
+/* hub feature image (car / speaking) — shows full photo + rotates */
+.fimg{margin-top:18px;position:relative;width:100%;aspect-ratio:3/4;overflow:hidden;border:1px solid var(--line);background:#06101d}
+.fimg .fslide{position:absolute;inset:0;opacity:0;transition:opacity 1.2s ease}
+.fimg .fslide.on{opacity:1}
+.fimg img{width:100%;height:100%;object-fit:contain}
+.fimg .badge{position:absolute;top:12px;left:12px;background:var(--gold);color:var(--midnight);font-size:10px;font-weight:800;letter-spacing:1px;text-transform:uppercase;padding:5px 11px;z-index:3}
 
 /* socials */
 .div{text-align:center;color:var(--muted);font-size:11px;letter-spacing:2px;text-transform:uppercase;margin:16px 0}
@@ -293,7 +294,10 @@ section{padding:48px 22px}
     <div class="eye rv">Start Here</div>
     <div class="h2 rv d1">New to all this? <i>Start from zero.</i></div>
     <div class="sub rv d2">Credit from scratch — build it, repair it, and turn it into a real business. Step by step, nobody left behind.</div>
-    <div class="fimg rv"><div class="badge">Start from zero</div><img src="media/start-beginners.jpg" alt="Dyrique mentoring a young student" style="object-position:center 16%"></div>
+    <div class="fimg rv" data-rotate><div class="badge">Start from zero</div>
+      <div class="fslide on"><img src="media/start-beginners.jpg" alt="Dyrique mentoring a young student"></div>
+      <div class="fslide"><img src="media/hero-camp.jpg" alt="Dyrique with students"></div>
+    </div>
     <a class="bookme rv" href="https://calendly.com/dyrique3" target="_blank" rel="noopener">🚀 Start With a Free Call →</a>
   </section>
 
@@ -302,7 +306,11 @@ section{padding:48px 22px}
     <div class="eye rv">Credit + Cars</div>
     <div class="h2 rv d1">Need a car? <i>I got you.</i></div>
     <div class="sub rv d2">I did it myself. On a free call I'll help you get approved, pick the right deal, and build your credit while you drive.</div>
-    <div class="fimg rv"><div class="badge">I did it myself</div><img src="media/car-dyrique.jpg" alt="Dyrique with his new car" style="object-position:center 20%"></div>
+    <div class="fimg rv" data-rotate><div class="badge">I did it myself</div>
+      <div class="fslide on"><img src="media/car-dyrique.jpg" alt="Dyrique with his new car"></div>
+      <div class="fslide"><img src="media/car-golden.jpg" alt="Dyrique with his new Kia"></div>
+      <div class="fslide"><img src="media/car-2.jpg" alt="Dyrique with his new car"></div>
+    </div>
     <a class="bookme rv" href="https://calendly.com/dyrique3" target="_blank" rel="noopener">🚗 Book a Free Call →</a>
     <div class="freeintro rv">Independent credit &amp; financing guidance — not a dealership or lender.</div>
   </section>
@@ -312,7 +320,10 @@ section{padding:48px 22px}
     <div class="eye rv">Speaking &amp; Schools</div>
     <div class="h2 rv d1">Bring me to your <i>students.</i></div>
     <div class="sub rv d2">Pay me to teach your students, or book me to speak &amp; run in-person events — real talk on money, credit &amp; building from nothing.</div>
-    <div class="fimg rv"><div class="badge">Speaking &amp; Events</div><img src="media/speak-event.jpg" alt="Dyrique at a speaking event" style="object-position:center 22%"></div>
+    <div class="fimg rv" data-rotate><div class="badge">Speaking &amp; Events</div>
+      <div class="fslide on"><img src="media/speak-event.jpg" alt="Dyrique at a speaking event"></div>
+      <div class="fslide"><img src="media/speak-2.jpg" alt="Dyrique at an event"></div>
+    </div>
     <a class="bookme rv" href="https://calendly.com/dyrique3" target="_blank" rel="noopener">🎤 Book Me to Speak →</a>
   </section>
 
@@ -352,6 +363,11 @@ section{padding:48px 22px}
   // hero photo rotation
   var slides=document.querySelectorAll('.hero .slides img');
   if(slides.length>1){var si=0;setInterval(function(){slides[si].classList.remove('active');si=(si+1)%slides.length;slides[si].classList.add('active');},4500);}
+  // feature section photo rotations (car / speaking / beginners)
+  document.querySelectorAll('[data-rotate]').forEach(function(box){
+    var fs=box.querySelectorAll('.fslide'); if(fs.length<2)return;
+    var fi=0; setInterval(function(){fs[fi].classList.remove('on');fi=(fi+1)%fs.length;fs[fi].classList.add('on');},4200);
+  });
 })();
 (function(){
   var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.14});
