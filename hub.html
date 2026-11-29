@@ -108,6 +108,21 @@ section{padding:48px 22px}
 .ln.feat{background:linear-gradient(100deg,rgba(198,161,91,.2),rgba(231,178,62,.08));border-color:var(--gold);animation:halo 3s ease-in-out infinite}
 @keyframes halo{50%{box-shadow:0 0 26px -6px rgba(231,178,62,.5)}}
 
+/* credentials */
+.credband{margin-top:20px;border:1px solid rgba(198,161,91,.4);background:rgba(198,161,91,.08);padding:14px 16px;text-align:center;font-size:12.5px;color:var(--cream);font-weight:500;letter-spacing:.3px;line-height:1.7}
+.credband b{color:var(--gold2)}
+.pgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:14px}
+.pgrid figure{position:relative;overflow:hidden;border:1px solid var(--line);background:#000}
+.pgrid img{width:100%;height:150px;object-fit:cover;transition:.4s}
+.pgrid figure:hover img{transform:scale(1.06)}
+.pgrid figcaption{position:absolute;left:0;right:0;bottom:0;padding:8px 10px;background:linear-gradient(transparent,rgba(5,12,23,.92));font-size:10px;font-weight:600;letter-spacing:.3px;text-transform:uppercase}
+/* pillars */
+.pillars{margin-top:22px;display:flex;flex-direction:column;gap:13px}
+.pil{display:flex;gap:14px;align-items:flex-start;border-left:2px solid var(--gold);padding:4px 0 4px 15px}
+.pil .pio{font-size:21px;width:26px;text-align:center;flex-shrink:0;line-height:1.2}
+.pil b{font-family:'Fraunces',serif;font-size:16px;display:block}
+.pil span{font-size:13px;color:var(--muted);font-weight:300}
+
 /* socials */
 .div{text-align:center;color:var(--muted);font-size:11px;letter-spacing:2px;text-transform:uppercase;margin:16px 0}
 .socials{display:flex;justify-content:center;flex-wrap:wrap;gap:11px}
@@ -205,28 +220,39 @@ section{padding:48px 22px}
     </div>
   </section>
 
-  <!-- JOURNEY -->
+  <!-- CERTIFIED TO SCALE -->
   <section style="padding-top:8px">
-    <div class="eye rv">The Come-Up</div>
-    <div class="h2 rv d1">From reselling to <i>stages.</i></div>
-    <div class="jr">
-      <div class="pf rv"><span class="yr">7NEWS</span><span><b>Featured on WSVN 7News</b><span>Quoted on Miami Gardens' youth entrepreneurship camp.</span></span></div>
-      <div class="pf rv d1"><span class="yr">SPEAKER</span><span><b>Spoke at Norland &amp; youth events</b><span>On stages across Miami teaching young founders to build.</span></span></div>
-      <div class="pf rv d2"><span class="yr">FOUNDER</span><span><b>Built SSK from scratch</b><span>Reselling clothes &amp; sneakers → a real streetwear brand.</span></span></div>
-      <div class="pf rv d3"><span class="yr">NOW</span><span><b>Brickell · Dyrique Mendoza LLC</b><span>Helping the next generation launch &amp; get fundable.</span></span></div>
+    <div class="eye rv">Certified to Scale</div>
+    <div class="h2 rv d1">Not just brands. <i>Full businesses.</i></div>
+    <div class="sub rv d2">Backed by real credentials — a degree, a banker's seat, and years on the stage and in the community.</div>
+    <div class="credband rv">🎓 <b>Full Sail University Graduate</b> · Business &amp; Digital Marketing &nbsp;&nbsp;·&nbsp;&nbsp; 🏦 <b>Banking experience</b> — trained inside a national bank</div>
+    <div class="pgrid rv">
+      <figure><img src="media/cred-speaking.jpg" alt="Dyrique speaking"><figcaption>On the stage</figcaption></figure>
+      <figure><img src="media/cred-community.jpg" alt="Dyrique in the community"><figcaption>In the community</figcaption></figure>
+      <figure><img src="media/cred-field.jpg" alt="Dyrique in the field"><figcaption>In the field</figcaption></figure>
+    </div>
+  </section>
+
+  <!-- WHAT I DO / PILLARS -->
+  <section style="padding-top:8px">
+    <div class="eye rv">From the block to the boardroom</div>
+    <div class="h2 rv d1">I build real <i>CEOs.</i></div>
+    <div class="pillars">
+      <div class="pil rv"><span class="pio">🏦</span><div><b>Banking, from the inside</b><span>I've worked inside a national bank — I know how lenders actually think.</span></div></div>
+      <div class="pil rv d1"><span class="pio">📈</span><div><b>Credit, mastered</b><span>Build it, strengthen it, scale it, and leverage it into real capital.</span></div></div>
+      <div class="pil rv d2"><span class="pio">🏛️</span><div><b>Structure</b><span>Your LLC or Corp, set up the right way — the foundation under everything.</span></div></div>
+      <div class="pil rv d3"><span class="pio">🚀</span><div><b>Scale</b><span>Turn the hustle into a real company. From the block to the boardroom.</span></div></div>
     </div>
   </section>
 
   <!-- FUNNELS -->
   <section style="padding-top:8px">
-    <div class="eye rv">This is what we do</div>
-    <div class="h2 rv d1">Pick your <i>direction.</i> 👇</div>
+    <div class="eye rv">Ready to build?</div>
+    <div class="h2 rv d1">Let's build <i>your</i> CEO. 👇</div>
     <div class="links">
-      <a class="ln feat rv" href="https://calendly.com/dyrique3/consultation" target="_blank" rel="noopener"><span class="emo">📞</span><span class="t"><b>Book a Free 1-on-1 Call</b><span>Brand &amp; business — no pitch, just a plan</span></span><span class="arr">→</span></a>
+      <a class="ln feat rv" href="https://calendly.com/dyrique3/consultation" target="_blank" rel="noopener"><span class="emo">📞</span><span class="t"><b>Book a Free 1-on-1 Call</b><span>Let's map your come-up — block to boardroom</span></span><span class="arr">→</span></a>
+      <a class="ln rv" href="billionaires-club.html"><span class="emo">🏫</span><span class="t"><b>The Billionaires Club</b><span>Join the community — learn &amp; build together</span></span><span class="price">Join</span><span class="arr">→</span></a>
       <a class="ln rv" href="studio.html"><span class="emo">🌐</span><span class="t"><b>Get a Website + Brand Built</b><span>Pro site, logo &amp; brand — done for you</span></span><span class="arr">→</span></a>
-      <a class="ln rv" href="service-credit.html"><span class="emo">🏛️</span><span class="t"><b>Get Fundable</b><span>Business credit &amp; funding, step by step</span></span><span class="arr">→</span></a>
-      <a class="ln rv" href="contact.html"><span class="emo">👑</span><span class="t"><b>1-on-1 Consulting</b><span>Private coaching to hit your goals</span></span><span class="arr">→</span></a>
-      <a class="ln rv" href="billionaires-club.html"><span class="emo">🏫</span><span class="t"><b>The Billionaires Club</b><span>35 Fundable Tasks + the community</span></span><span class="price">Join</span><span class="arr">→</span></a>
       <a class="ln rv" href="fundable-tasks.html"><span class="emo">📦</span><span class="t"><b>Free: The 35 Fundable Tasks</b><span>The playbook, self-paced</span></span><span class="arr">→</span></a>
     </div>
     <!-- GOOGLE REVIEWS -->
