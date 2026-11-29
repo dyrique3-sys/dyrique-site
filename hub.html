@@ -117,6 +117,23 @@ section{padding:48px 22px}
 .degfeat .dt .dg{font-size:13px;color:var(--cream);font-weight:500;display:block;margin-top:7px}
 .degfeat .dt .db{font-size:12.5px;color:var(--muted);font-weight:300;display:block;margin-top:9px;line-height:1.6}
 @media(max-width:430px){.degfeat{flex-direction:column;text-align:center}.degfeat img{width:160px;height:214px}}
+.bookme{display:block;text-align:center;margin:22px auto 0;border:1px solid var(--gold);background:linear-gradient(100deg,rgba(198,161,91,.22),rgba(231,178,62,.09));color:var(--cream);padding:15px;font-family:'Fraunces',serif;font-size:17px;letter-spacing:.3px;transition:.2s}
+.bookme:hover,.bookme:active{background:var(--gold);color:var(--midnight);transform:translateY(-2px)}
+/* call tiers */
+.tiers{margin-top:22px;display:flex;flex-direction:column;gap:12px}
+.tier{border:1px solid var(--line);background:rgba(244,239,230,.03);padding:18px 20px;transition:.2s;display:block}
+.tier:hover,.tier:active{border-color:rgba(198,161,91,.55);transform:translateY(-2px);box-shadow:0 20px 50px -40px rgba(198,161,91,.7)}
+.tier.mid{border-color:var(--gold);background:linear-gradient(100deg,rgba(198,161,91,.14),rgba(231,178,62,.05))}
+.tier .th{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.tier .tn{font-family:'Fraunces',serif;font-size:18px;font-weight:600}
+.tier .tp{font-family:'Fraunces',serif;font-size:21px;color:var(--gold2);white-space:nowrap}
+.tier .tp small{font-size:12px;color:var(--muted)}
+.tier .td{font-size:13px;color:var(--muted);font-weight:300;margin-top:7px;line-height:1.55}
+.tier .tb{display:inline-flex;align-items:center;gap:6px;margin-top:13px;border:1px solid rgba(198,161,91,.6);padding:8px 15px;font-size:11.5px;font-weight:700;letter-spacing:.6px;text-transform:uppercase;color:var(--gold2)}
+.tier:hover .tb{background:var(--gold);color:var(--midnight);border-color:var(--gold)}
+.tier .pop{font-size:9.5px;letter-spacing:1px;text-transform:uppercase;color:var(--midnight);background:var(--gold);padding:2px 8px;font-weight:800;margin-left:8px;vertical-align:middle}
+.freeintro{text-align:center;margin-top:16px;font-size:12.5px;color:var(--muted)}
+.freeintro a{color:var(--gold2);border-bottom:1px solid rgba(198,161,91,.4)}
 .pgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:14px}
 .pgrid figure{position:relative;overflow:hidden;border:1px solid var(--line);background:#000}
 .pgrid img{width:100%;height:150px;object-fit:cover;transition:.4s}
@@ -135,6 +152,8 @@ section{padding:48px 22px}
 .soc{width:44px;height:44px;border:1px solid var(--line);display:flex;align-items:center;justify-content:center;transition:.18s;background:rgba(244,239,230,.04)}
 .soc:hover{background:var(--gold);border-color:var(--gold);transform:translateY(-3px)}
 .soc:hover svg{fill:var(--midnight)}.soc svg{width:18px;height:18px;fill:var(--cream);transition:.18s}
+.topsoc{padding:22px 22px 10px;border-bottom:1px solid var(--line)}
+.tslab{text-align:center;font-size:10px;letter-spacing:3px;text-transform:uppercase;color:var(--muted);margin-bottom:13px}
 
 /* press badge */
 .press{display:flex;flex-direction:column;align-items:center;gap:10px;padding:22px 20px 4px}
@@ -181,12 +200,16 @@ section{padding:48px 22px}
     <div class="scrollcue">↓</div>
   </div>
 
-  <!-- STATS -->
-  <div class="stats">
-    <div class="st"><div class="num" data-count="5">0</div><div class="lab">K+ Community</div></div>
-    <div class="st"><div class="num" data-count="100">0</div><div class="lab">K+ Views</div></div>
-    <div class="st"><div class="num" data-count="3">0</div><div class="lab">Brands Built</div></div>
-    <div class="st"><div class="num" data-count="5">0</div><div class="lab">Years Building</div></div>
+  <!-- SOCIALS (top) -->
+  <div class="topsoc">
+    <div class="tslab">Follow the journey</div>
+    <div class="socials rv">
+      <a class="soc" href="https://instagram.com/dyrique.mendoza" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 1.8.3 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.1.4.3 1 .4 2.2.1 1.3.1 1.7.1 4.9s0 3.6-.1 4.9c-.1 1.2-.3 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.1-1 .3-2.2.4-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-1.8-.3-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.1-.4-.3-1-.4-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.9c.1-1.2.3-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.1 1-.3 2.2-.4C8.4 2.2 8.8 2.2 12 2.2zm0 3.2A6.6 6.6 0 1012 18.6 6.6 6.6 0 0012 5.4zm0 10.9A4.3 4.3 0 1112 7.7a4.3 4.3 0 010 8.6zM18.9 5a1.5 1.5 0 11-3 0 1.5 1.5 0 013 0z"/></svg></a>
+      <a class="soc" href="https://youtube.com/@DyriqueMendoza" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24"><path d="M23 7.5a3 3 0 00-2.1-2.1C19 4.9 12 4.9 12 4.9s-7 0-8.9.5A3 3 0 001 7.5 31 31 0 00.5 12 31 31 0 001 16.5a3 3 0 002.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 002.1-2.1A31 31 0 0023.5 12 31 31 0 0023 7.5zM9.8 15.3V8.7l5.7 3.3z"/></svg></a>
+      <a class="soc" href="https://tiktok.com/@dyriquemendoza" target="_blank" rel="noopener" aria-label="TikTok"><svg viewBox="0 0 24 24"><path d="M16.5 3c.3 2.1 1.5 3.6 3.5 3.8V9c-1.3.1-2.5-.3-3.5-1v6.6c0 3.3-2.6 5.6-5.6 5.6A5.6 5.6 0 015.3 14a5.6 5.6 0 015.6-5.6c.3 0 .6 0 .9.1v2.6a3 3 0 00-.9-.1 3 3 0 103 3V3h2.6z"/></svg></a>
+      <a class="soc" href="https://linkedin.com/in/dyrique-mendoza-20547b241" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M4.98 3.5A2.5 2.5 0 002.5 6a2.5 2.5 0 005 0 2.5 2.5 0 00-2.52-2.5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05 4 0 4.78 2.65 4.78 6.1V21h-4v-5.5c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9V21H9z"/></svg></a>
+      <a class="soc" href="https://instagram.com/souljasteppin" target="_blank" rel="noopener" aria-label="SSK"><svg viewBox="0 0 24 24"><path d="M12 2l9 4.9v10.2L12 22l-9-4.9V6.9zm0 2.3L5 8.1v7.8l7 3.8 7-3.8V8.1z"/></svg></a>
+    </div>
   </div>
 
   <!-- PRESS BADGE -->
@@ -224,6 +247,7 @@ section{padding:48px 22px}
       <div class="vid rv"><video src="media/work-packshot.mp4" poster="media/work-packshot.jpg" autoplay muted loop playsinline></video><div class="lab">Product Film</div></div>
       <div class="vid rv d1"><video src="media/work-reel.mp4" poster="media/work-reel.jpg" autoplay muted loop playsinline></video><div class="lab">Social Reel</div></div>
     </div>
+    <a class="bookme rv" href="studio.html">🎬 Build Your Brand With Me →</a>
   </section>
 
   <!-- CERTIFIED TO SCALE -->
@@ -244,6 +268,7 @@ section{padding:48px 22px}
       <figure><img src="media/cred-community.jpg" alt="Dyrique in the community"><figcaption>In the community</figcaption></figure>
       <figure><img src="media/cred-field.jpg" alt="Dyrique in the field"><figcaption>In the field</figcaption></figure>
     </div>
+    <a class="bookme rv" href="#calls">📅 Book Me — choose your call →</a>
   </section>
 
   <!-- WHAT I DO / PILLARS -->
@@ -258,13 +283,37 @@ section{padding:48px 22px}
     </div>
   </section>
 
+  <!-- CALL TIERS -->
+  <section id="calls" style="padding-top:8px">
+    <div class="eye rv">Book a Call</div>
+    <div class="h2 rv d1">Work with me <i>1-on-1.</i></div>
+    <div class="sub rv d2">Pick the level that fits where you are. We get on a call and build.</div>
+    <div class="tiers">
+      <a class="tier rv" href="https://buy.stripe.com/aFa9AL40g6tY3uL7cU4Ja00" target="_blank" rel="noopener">
+        <div class="th"><span class="tn">Focus Reset</span><span class="tp">$50</span></div>
+        <div class="td">A 30–45 min diagnostic. We find exactly where you're stuck and you leave with 3 clear moves to make now.</div>
+        <span class="tb">Book Focus Reset →</span>
+      </a>
+      <a class="tier mid rv d1" href="https://buy.stripe.com/cNi28j7csbOi3uLap64Ja01" target="_blank" rel="noopener">
+        <div class="th"><span class="tn">Fundability Deep Dive<span class="pop">Most Picked</span></span><span class="tp">$150</span></div>
+        <div class="td">Your full game plan — credit, business structure, and your funding path mapped out step by step.</div>
+        <span class="tb">Book Deep Dive →</span>
+      </a>
+      <a class="tier rv d2" href="https://buy.stripe.com/14AdR18gw2dIaXdbta4Ja02" target="_blank" rel="noopener">
+        <div class="th"><span class="tn">Monthly Advisory</span><span class="tp">$500<small>/mo</small></span></div>
+        <div class="td">I'm in your corner every month — building, scaling, and keeping you accountable from the block to the boardroom.</div>
+        <span class="tb">Start Monthly →</span>
+      </a>
+    </div>
+    <div class="freeintro rv">Not ready to pick? <a href="https://calendly.com/dyrique3/consultation" target="_blank" rel="noopener">Start with a free intro call →</a></div>
+  </section>
+
   <!-- FUNNELS -->
   <section style="padding-top:8px">
-    <div class="eye rv">Ready to build?</div>
-    <div class="h2 rv d1">Let's build <i>your</i> CEO. 👇</div>
+    <div class="eye rv">More ways in</div>
+    <div class="h2 rv d1">Or go <i>deeper.</i> 👇</div>
     <div class="links">
-      <a class="ln feat rv" href="https://calendly.com/dyrique3/consultation" target="_blank" rel="noopener"><span class="emo">📞</span><span class="t"><b>Book a Free 1-on-1 Call</b><span>Let's map your come-up — block to boardroom</span></span><span class="arr">→</span></a>
-      <a class="ln rv" href="billionaires-club.html"><span class="emo">🏫</span><span class="t"><b>The Billionaires Club</b><span>Join the community — learn &amp; build together</span></span><span class="price">Join</span><span class="arr">→</span></a>
+      <a class="ln feat rv" href="billionaires-club.html"><span class="emo">🏫</span><span class="t"><b>The Billionaires Club</b><span>Join the community — learn &amp; build together</span></span><span class="price">Join</span><span class="arr">→</span></a>
       <a class="ln rv" href="studio.html"><span class="emo">🌐</span><span class="t"><b>Get a Website + Brand Built</b><span>Pro site, logo &amp; brand — done for you</span></span><span class="arr">→</span></a>
       <a class="ln rv" href="fundable-tasks.html"><span class="emo">📦</span><span class="t"><b>Free: The 35 Fundable Tasks</b><span>The playbook, self-paced</span></span><span class="arr">→</span></a>
     </div>
@@ -282,14 +331,6 @@ section{padding:48px 22px}
       </div>
     </div>
 
-    <div class="div">Follow the journey</div>
-    <div class="socials rv">
-      <a class="soc" href="https://instagram.com/dyrique.mendoza" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 1.8.3 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.1.4.3 1 .4 2.2.1 1.3.1 1.7.1 4.9s0 3.6-.1 4.9c-.1 1.2-.3 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.1-1 .3-2.2.4-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-1.8-.3-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.1-.4-.3-1-.4-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.9c.1-1.2.3-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.1 1-.3 2.2-.4C8.4 2.2 8.8 2.2 12 2.2zm0 3.2A6.6 6.6 0 1012 18.6 6.6 6.6 0 0012 5.4zm0 10.9A4.3 4.3 0 1112 7.7a4.3 4.3 0 010 8.6zM18.9 5a1.5 1.5 0 11-3 0 1.5 1.5 0 013 0z"/></svg></a>
-      <a class="soc" href="https://youtube.com/@DyriqueMendoza" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24"><path d="M23 7.5a3 3 0 00-2.1-2.1C19 4.9 12 4.9 12 4.9s-7 0-8.9.5A3 3 0 001 7.5 31 31 0 00.5 12 31 31 0 001 16.5a3 3 0 002.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 002.1-2.1A31 31 0 0023.5 12 31 31 0 0023 7.5zM9.8 15.3V8.7l5.7 3.3z"/></svg></a>
-      <a class="soc" href="https://tiktok.com/@dyriquemendoza" target="_blank" rel="noopener" aria-label="TikTok"><svg viewBox="0 0 24 24"><path d="M16.5 3c.3 2.1 1.5 3.6 3.5 3.8V9c-1.3.1-2.5-.3-3.5-1v6.6c0 3.3-2.6 5.6-5.6 5.6A5.6 5.6 0 015.3 14a5.6 5.6 0 015.6-5.6c.3 0 .6 0 .9.1v2.6a3 3 0 00-.9-.1 3 3 0 103 3V3h2.6z"/></svg></a>
-      <a class="soc" href="https://linkedin.com/in/dyrique-mendoza-20547b241" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M4.98 3.5A2.5 2.5 0 002.5 6a2.5 2.5 0 005 0 2.5 2.5 0 00-2.52-2.5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05 4 0 4.78 2.65 4.78 6.1V21h-4v-5.5c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9V21H9z"/></svg></a>
-      <a class="soc" href="https://instagram.com/souljasteppin" target="_blank" rel="noopener" aria-label="SSK"><svg viewBox="0 0 24 24"><path d="M12 2l9 4.9v10.2L12 22l-9-4.9V6.9zm0 2.3L5 8.1v7.8l7 3.8 7-3.8V8.1z"/></svg></a>
-    </div>
   </section>
 
   <div class="foot">
