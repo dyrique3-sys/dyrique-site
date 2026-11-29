@@ -113,6 +113,15 @@ section{padding:48px 22px}
 .soc:hover{background:var(--gold);border-color:var(--gold);transform:translateY(-3px)}
 .soc:hover svg{fill:var(--midnight)}.soc svg{width:18px;height:18px;fill:var(--cream);transition:.18s}
 
+/* press badge */
+.press{display:flex;flex-direction:column;align-items:center;gap:10px;padding:22px 20px 4px}
+.press .plab{font-size:10px;letter-spacing:3px;text-transform:uppercase;color:var(--muted);font-weight:700}
+.pbadge{display:inline-flex;align-items:center;gap:11px;border:1px solid rgba(198,161,91,.4);background:rgba(244,239,230,.04);padding:11px 18px;transition:.2s}
+.pbadge:hover,.pbadge:active{border-color:var(--gold);background:rgba(198,161,91,.1);transform:translateY(-2px)}
+.pbadge .seven{width:30px;height:30px;background:#E2231A;color:#fff;font-family:'Fraunces',serif;font-weight:700;font-size:19px;display:flex;align-items:center;justify-content:center;line-height:1;flex-shrink:0}
+.pbadge .pt b{font-family:'Fraunces',serif;font-size:15px;font-weight:600;display:block;line-height:1.1}
+.pbadge .pt span{font-size:10.5px;color:var(--muted);letter-spacing:.5px}
+.pbadge .arr{color:var(--gold);font-size:13px}
 /* google reviews */
 .greviews{margin-top:28px;border:1px solid var(--line);background:rgba(244,239,230,.035);padding:24px 20px;text-align:center}
 .greviews .gtop{display:flex;align-items:center;justify-content:center;gap:9px}
@@ -151,6 +160,16 @@ section{padding:48px 22px}
     <div class="st"><div class="num" data-count="100">0</div><div class="lab">K+ Views</div></div>
     <div class="st"><div class="num" data-count="3">0</div><div class="lab">Brands Built</div></div>
     <div class="st"><div class="num" data-count="21">0</div><div class="lab">Years Old</div></div>
+  </div>
+
+  <!-- PRESS BADGE -->
+  <div class="press rv">
+    <div class="plab">As Featured On</div>
+    <a class="pbadge" href="https://wsvn.com/news/local/miami-dade/miami-gardens-launches-dusk-to-dawn-night-camp-a-summer-entrepreneurial-program-for-children/" target="_blank" rel="noopener">
+      <span class="seven">7</span>
+      <span class="pt"><b>WSVN 7News</b><span>Miami · Youth entrepreneurship story</span></span>
+      <span class="arr">↗</span>
+    </a>
   </div>
 
   <!-- CASE STUDIES -->
