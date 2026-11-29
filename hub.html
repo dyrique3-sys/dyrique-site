@@ -111,6 +111,12 @@ section{padding:48px 22px}
 /* credentials */
 .credband{margin-top:20px;border:1px solid rgba(198,161,91,.4);background:rgba(198,161,91,.08);padding:14px 16px;text-align:center;font-size:12.5px;color:var(--cream);font-weight:500;letter-spacing:.3px;line-height:1.7}
 .credband b{color:var(--gold2)}
+.degfeat{margin-top:18px;display:flex;gap:16px;align-items:center;border:1px solid rgba(198,161,91,.4);background:rgba(198,161,91,.06);padding:16px}
+.degfeat img{width:132px;height:176px;object-fit:cover;object-position:center top;border:2px solid var(--gold);flex-shrink:0}
+.degfeat .dt b{font-family:'Fraunces',serif;font-size:19px;color:var(--gold2);display:block;line-height:1.1}
+.degfeat .dt .dg{font-size:13px;color:var(--cream);font-weight:500;display:block;margin-top:7px}
+.degfeat .dt .db{font-size:12.5px;color:var(--muted);font-weight:300;display:block;margin-top:9px;line-height:1.6}
+@media(max-width:430px){.degfeat{flex-direction:column;text-align:center}.degfeat img{width:160px;height:214px}}
 .pgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:14px}
 .pgrid figure{position:relative;overflow:hidden;border:1px solid var(--line);background:#000}
 .pgrid img{width:100%;height:150px;object-fit:cover;transition:.4s}
@@ -196,13 +202,13 @@ section{padding:48px 22px}
   <!-- CASE STUDIES -->
   <section>
     <div class="eye rv">The Proof</div>
-    <div class="h2 rv d1">He doesn't just advise. He builds <i>real brands.</i></div>
-    <div class="sub rv d2">A full brand, built end to end — site, store, funnel, content. Live right now.</div>
+    <div class="h2 rv d1">He doesn't just advise. He builds <i>real businesses.</i></div>
+    <div class="sub rv d2">Not a logo — a full, operating company. Brand, store, payments, funnel, the works. Live right now.</div>
     <div class="cases">
       <a class="case rv" href="https://www.elev8tide.com" target="_blank" rel="noopener">
-        <div class="shot"><div class="badge">Live Brand ↗</div><img src="media/case-elev8.jpg" alt="Elev8tide"></div>
-        <div class="cb"><h3>ELEV8TIDE</h3><p>Branded a wellness company from the ground up — live website, full online store, lead funnel, email engine &amp; scroll-stopping content.</p>
-          <div class="tags"><span>Website</span><span>Store</span><span>Funnel</span><span>Email</span><span>Content</span></div></div>
+        <div class="shot"><div class="badge">Live Business ↗</div><img src="media/case-elev8.jpg" alt="Elev8tide"></div>
+        <div class="cb"><h3>ELEV8TIDE</h3><p>Built a wellness company into a real, running business — live store taking orders, payment system, lead funnel, email engine &amp; content. Not a logo. A company.</p>
+          <div class="tags"><span>Brand</span><span>Online Store</span><span>Payments</span><span>Funnel</span><span>Email Engine</span></div></div>
       </a>
     </div>
   </section>
@@ -225,7 +231,14 @@ section{padding:48px 22px}
     <div class="eye rv">Certified to Scale</div>
     <div class="h2 rv d1">Not just brands. <i>Full businesses.</i></div>
     <div class="sub rv d2">Backed by real credentials — a degree, a banker's seat, and years on the stage and in the community.</div>
-    <div class="credband rv">🎓 <b>Full Sail University Graduate</b> · Business &amp; Digital Marketing &nbsp;&nbsp;·&nbsp;&nbsp; 🏦 <b>Banking experience</b> — trained inside a national bank</div>
+    <div class="degfeat rv">
+      <img src="media/cred-degree.jpg" alt="Dyrique Mendoza holding his Full Sail University degree">
+      <div class="dt">
+        <b>Full Sail University Graduate</b>
+        <span class="dg">🎓 Business &amp; Digital Marketing</span>
+        <span class="db">The training to build and scale real companies — plus 🏦 banking experience from inside a national bank.</span>
+      </div>
+    </div>
     <div class="pgrid rv">
       <figure><img src="media/cred-speaking.jpg" alt="Dyrique speaking"><figcaption>On the stage</figcaption></figure>
       <figure><img src="media/cred-community.jpg" alt="Dyrique in the community"><figcaption>In the community</figcaption></figure>
