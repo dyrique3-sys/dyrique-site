@@ -73,9 +73,14 @@ a{color:inherit;text-decoration:none}
 /* car section */
 .carsec{padding:10px 0 80px}
 .carsec .cw{display:grid;grid-template-columns:.82fr 1fr;gap:44px;align-items:center;max-width:1040px;margin:0 auto;padding:0 24px}
-.carsec .cimg{position:relative}
-.carsec .cimg img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center;border:1px solid var(--line);display:block}
-.carsec .cimg .chip{position:absolute;bottom:12px;left:12px;background:var(--gold);color:var(--midnight);font-size:10px;font-weight:700;letter-spacing:1px;text-transform:uppercase;padding:6px 12px}
+.carsec .cimg{position:relative;padding:0 14px 30px 0}
+.carsec .cimg .main{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center;border:1px solid var(--line);display:block}
+.carsec .cimg .inset{position:absolute;right:0;bottom:0;width:44%;aspect-ratio:3/4;object-fit:cover;object-position:center;border:4px solid var(--cream);box-shadow:0 24px 48px -24px rgba(10,27,48,.55)}
+.carsec .cimg .chip{position:absolute;top:12px;left:12px;background:var(--gold);color:var(--midnight);font-size:10px;font-weight:700;letter-spacing:1px;text-transform:uppercase;padding:6px 12px;z-index:2}
+.carsec ul{list-style:none;margin:20px 0 0;font-size:14.5px;color:#33404f}
+.carsec li{padding:7px 0 7px 24px;position:relative;font-weight:400}
+.carsec li::before{content:"";position:absolute;left:0;top:14px;width:9px;height:9px;background:var(--gold);transform:rotate(45deg)}
+.carsec .cfree{margin-top:12px;font-size:13px;color:var(--muted);letter-spacing:.3px}
 .carsec .eyebrow3{text-transform:uppercase;letter-spacing:3px;font-size:11px;color:var(--gold);font-weight:700;margin-bottom:14px}
 .carsec h2{font-family:'Fraunces',serif;font-size:clamp(26px,4vw,38px);font-weight:500;color:var(--navy);line-height:1.1;letter-spacing:-.3px}
 .carsec h2 i{color:var(--gold);font-style:italic}
@@ -159,15 +164,22 @@ a{color:inherit;text-decoration:none}
 <section class="carsec">
   <div class="cw">
     <div class="cimg">
-      <img src="media/car-dyrique.jpg" alt="Dyrique Mendoza with his new car">
+      <img class="main" src="media/car-golden.jpg" alt="Dyrique Mendoza with his new Kia">
+      <img class="inset" src="media/car-dyrique.jpg" alt="Dyrique Mendoza with his car">
       <span class="chip">Did it myself</span>
     </div>
     <div class="ctxt">
       <div class="eyebrow3">Credit + Cars</div>
       <h2>Need a car — but <i>don't know where to start?</i></h2>
-      <p>I just did it. Now I'll walk you through the whole thing: how to get approved, how to spot the right deal, and how to <b>build your credit while you do it</b>. From your first car to your first business, I'll show you how to use credit the smart way — so you drive off ahead, not behind.</p>
-      <a class="cta" href="https://calendly.com/dyrique3" target="_blank" rel="noopener">Let's map your approval →</a>
-      <div class="cdis">Independent guidance &amp; credit coaching — not a dealership or lender.</div>
+      <p>I just did it myself. On a <b>free call</b>, I'll walk you through the whole thing — so you drive off ahead, not behind. From your first car to your first business, it's all the same move: use credit the smart way.</p>
+      <ul>
+        <li>Get approved the right way</li>
+        <li>Spot the deal that builds you, not breaks you</li>
+        <li>Grow your credit while you drive</li>
+      </ul>
+      <a class="cta" href="https://calendly.com/dyrique3" target="_blank" rel="noopener">Book a Free Call →</a>
+      <div class="cfree">Free · 1-on-1 · booked through Calendly</div>
+      <div class="cdis" style="margin-top:12px;font-size:12px;color:var(--muted)">Independent guidance &amp; credit coaching — not a dealership or lender.</div>
     </div>
   </div>
 </section>
