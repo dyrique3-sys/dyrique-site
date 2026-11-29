@@ -70,6 +70,20 @@ a{color:inherit;text-decoration:none}
 .close h2 i{color:var(--gold2)}
 .close p{color:rgba(244,239,230,.7);margin:14px auto 0;max-width:480px;font-weight:300}
 
+/* car section */
+.carsec{padding:10px 0 80px}
+.carsec .cw{display:grid;grid-template-columns:.82fr 1fr;gap:44px;align-items:center;max-width:1040px;margin:0 auto;padding:0 24px}
+.carsec .cimg{position:relative}
+.carsec .cimg img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center;border:1px solid var(--line);display:block}
+.carsec .cimg .chip{position:absolute;bottom:12px;left:12px;background:var(--gold);color:var(--midnight);font-size:10px;font-weight:700;letter-spacing:1px;text-transform:uppercase;padding:6px 12px}
+.carsec .eyebrow3{text-transform:uppercase;letter-spacing:3px;font-size:11px;color:var(--gold);font-weight:700;margin-bottom:14px}
+.carsec h2{font-family:'Fraunces',serif;font-size:clamp(26px,4vw,38px);font-weight:500;color:var(--navy);line-height:1.1;letter-spacing:-.3px}
+.carsec h2 i{color:var(--gold);font-style:italic}
+.carsec p{color:var(--muted);font-size:15.5px;margin-top:18px;font-weight:300}
+.carsec .cta{margin-top:26px}
+.carsec .cdis{margin-top:14px;font-size:12px;color:var(--muted);font-weight:300}
+@media(max-width:820px){.carsec .cw{grid-template-columns:1fr;max-width:440px;gap:26px}}
+
 /* footer */
 .foot{background:var(--navy);color:rgba(244,239,230,.6);padding:34px 0;font-size:13px;text-align:center;border-top:1px solid rgba(244,239,230,.1)}
 .foot a{color:var(--gold2)}
@@ -137,6 +151,23 @@ a{color:inherit;text-decoration:none}
         <a class="pay" href="https://calendly.com/dyrique3/30min" target="_blank" rel="noopener" data-tier="advisory-500">Book Now</a>
       </div>
 
+    </div>
+  </div>
+</section>
+
+<!-- CAR / CREDIT -->
+<section class="carsec">
+  <div class="cw">
+    <div class="cimg">
+      <img src="media/car-dyrique.jpg" alt="Dyrique Mendoza with his new car">
+      <span class="chip">Did it myself</span>
+    </div>
+    <div class="ctxt">
+      <div class="eyebrow3">Credit + Cars</div>
+      <h2>Need a car — but <i>don't know where to start?</i></h2>
+      <p>I just did it. Now I'll walk you through the whole thing: how to get approved, how to spot the right deal, and how to <b>build your credit while you do it</b>. From your first car to your first business, I'll show you how to use credit the smart way — so you drive off ahead, not behind.</p>
+      <a class="cta" href="https://calendly.com/dyrique3" target="_blank" rel="noopener">Let's map your approval →</a>
+      <div class="cdis">Independent guidance &amp; credit coaching — not a dealership or lender.</div>
     </div>
   </div>
 </section>
