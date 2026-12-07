@@ -8,30 +8,39 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,500&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
 <style>
-  :root{ --ink:#0A141F; --ink2:#0e1b2a; --gold:#C9A24B; --gold2:#E7C77A; --cream:#EDE6D8; --muted:#9aa7b5; }
+  :root{ --ink:#0A141F; --gold:#C9A24B; --gold2:#E7C77A; --cream:#EDE6D8; --muted:#9aa7b5; }
   *{box-sizing:border-box;} html,body{margin:0;}
   body{font-family:'Montserrat',Arial,sans-serif;background:var(--ink);color:var(--cream);line-height:1.6;-webkit-font-smoothing:antialiased;}
   .wrap{max-width:900px;margin:0 auto;padding:0 26px;}
   a{color:var(--gold2);text-decoration:none;}
-  /* top bar */
   .topbar{position:absolute;top:0;left:0;right:0;z-index:3;}
   .topbar .wrap{display:flex;justify-content:space-between;align-items:center;padding:20px 26px;font-size:12px;letter-spacing:1px;text-transform:uppercase;}
   .topbar .name{color:#fff;font-weight:600;} .topbar a{color:#d7dde4;margin-left:18px;} .topbar a:hover{color:var(--gold2);}
-  /* hero */
-  .hero{position:relative;min-height:62vh;display:flex;align-items:flex-end;
+  .hero{position:relative;min-height:66vh;display:flex;align-items:flex-end;
     background:linear-gradient(180deg,rgba(8,16,26,.35) 0%,rgba(8,16,26,.72) 55%,rgba(10,20,31,1) 100%), url('proof_img/ewe_wwr.jpg') center 30%/cover no-repeat;}
   .hero .wrap{padding-bottom:46px;}
   .eyebrow{font-size:12px;letter-spacing:4px;text-transform:uppercase;color:var(--gold2);margin-bottom:14px;}
-  .hero h1{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:64px;line-height:1;margin:0 0 10px;color:#fff;}
+  .hero h1{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:66px;line-height:1;margin:0 0 10px;color:#fff;}
   .hero .role{font-size:13px;letter-spacing:1px;color:#cfd6de;}
   .rule{width:54px;height:2px;background:var(--gold);margin:18px 0 0;}
-  /* sections */
-  section{padding:40px 0;}
-  .lead{font-family:'Cormorant Garamond',serif;font-size:26px;font-weight:500;font-style:italic;color:var(--cream);max-width:720px;}
-  .lead b{font-style:normal;color:var(--gold2);}
+  section{padding:42px 0;}
+  .lead{font-family:'Cormorant Garamond',serif;font-size:27px;font-weight:500;color:var(--cream);max-width:760px;}
+  .lead b{color:var(--gold2);}
+  p.story{font-size:16px;color:#c7cfd8;max-width:720px;margin:16px 0 0;}
   h2{font-size:12px;letter-spacing:3px;text-transform:uppercase;color:var(--gold);margin:40px 0 16px;font-weight:600;}
+  /* full-bleed cinematic bands */
+  .band{position:relative;min-height:52vh;display:flex;align-items:center;justify-content:center;text-align:center;
+    background-size:cover;background-position:center;margin:10px 0;}
+  .band::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,16,26,.62),rgba(8,16,26,.78));}
+  .band .inner{position:relative;max-width:760px;padding:0 26px;}
+  .band .k{font-size:12px;letter-spacing:4px;text-transform:uppercase;color:var(--gold2);margin-bottom:16px;}
+  .band .q{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:34px;line-height:1.25;color:#fff;}
+  .band .q b{font-style:normal;color:var(--gold2);}
+  .moodrow{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;}
+  .moodrow img{width:100%;height:170px;object-fit:cover;display:block;filter:saturate(1.05) contrast(1.02);}
+  .moodcap{font-size:11px;letter-spacing:1px;text-transform:uppercase;color:var(--muted);margin-top:8px;}
   .chips{display:flex;flex-wrap:wrap;gap:10px;}
-  .chip{border:1px solid rgba(201,162,75,.4);color:var(--cream);border-radius:40px;padding:8px 18px;font-size:13px;letter-spacing:.3px;}
+  .chip{border:1px solid rgba(201,162,75,.4);color:var(--cream);border-radius:40px;padding:8px 18px;font-size:13px;}
   .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;}
   .gallery img{width:100%;height:300px;object-fit:cover;display:block;border:1px solid rgba(201,162,75,.35);}
   .vidwrap{max-width:380px;} .vid{width:100%;display:block;border:1px solid rgba(201,162,75,.4);}
@@ -40,13 +49,13 @@
   .links a:hover{background:var(--gold);color:var(--ink);}
   footer{border-top:1px solid rgba(201,162,75,.2);padding:28px 0 56px;font-size:12px;letter-spacing:1px;color:var(--muted);}
   footer a{margin-right:20px;text-transform:uppercase;}
-  @media(max-width:560px){ .hero h1{font-size:44px;} }
+  @media(max-width:560px){ .hero h1{font-size:44px;} .band .q{font-size:25px;} .moodrow img{height:120px;} }
 </style>
 </head>
 <body>
 <div class="topbar"><div class="wrap">
   <span class="name">Dyrique Mendoza</span>
-  <span><a href="case-llc.html">DM LLC</a><a href="case-bsi.html">BSI</a><a href="https://dyriquemendoza.com">Home</a></span>
+  <span><a href="case-llc.html">DM LLC</a><a href="case-bsi.html">BSI</a><a href="case-community.html">Community</a><a href="https://dyriquemendoza.com">Home</a></span>
 </div></div>
 
 <div class="hero"><div class="wrap">
@@ -58,14 +67,28 @@
 
 <main class="wrap">
   <section>
-    <p class="lead">2.5 years producing live business &amp; entertainment events — <b>$350K in ticket sales</b>,
-      keynotes, and the Wealth Without Risk / Forbes World Tour.</p>
+    <p class="lead">Two and a half years. I didn't just <i>work</i> events — I helped build the rooms most people
+      never get into.</p>
+    <p class="story">From Jr. Account Executive to Account Executive, I ran the machine behind live business &amp;
+      entertainment experiences: the funnels that filled the room, the ticket sales that funded it, and the
+      keynotes that closed it. <b>$350K in ticket sales.</b> The Wealth Without Risk Tour. The Forbes World Tour.
+      I was in the room taking notes while the people around me were running real money.</p>
+  </section>
+</main>
 
+<!-- the rooms -->
+<div class="band" style="background-image:url('proof_img/lux_toast.jpg');"><div class="inner">
+  <div class="k">The rooms</div>
+  <div class="q">American Express. Millionaires in the room. The <b>Forbes World Tour.</b><br>At 20-something, that was my classroom.</div>
+</div></div>
+
+<main class="wrap">
+  <section>
     <h2>Skills learned &amp; used</h2>
     <div class="chips">
       <span class="chip">Sales funnels (Russell Brunson)</span><span class="chip">Ticket-sales operations</span>
       <span class="chip">Event production</span><span class="chip">Keynote speaking</span>
-      <span class="chip">Partnerships</span><span class="chip">On-stage delivery</span>
+      <span class="chip">High-level networking</span><span class="chip">On-stage delivery</span>
     </div>
 
     <h2>From the events</h2>
@@ -74,6 +97,23 @@
       <img src="proof_img/ewe_philly_keynote.jpg" alt="After the keynote in Philadelphia">
       <img src="proof_img/ewe_philly_ceo.jpg" alt="At the Philadelphia event">
     </div>
+  </section>
+</main>
+
+<!-- mood band -->
+<div class="band" style="background-image:url('proof_img/lux_yacht.jpg');"><div class="inner">
+  <div class="k">The circuit</div>
+  <div class="q">Miami. Yachts, jets, and the <b>luxury-event world</b> these rooms moved in.</div>
+</div></div>
+
+<main class="wrap">
+  <section>
+    <div class="moodrow">
+      <img src="proof_img/lux_car.jpg" alt="Luxury car">
+      <img src="proof_img/lux_jet.jpg" alt="Private jet">
+      <img src="proof_img/lux_palms.jpg" alt="Miami palms">
+    </div>
+    <div class="moodcap">The lifestyle behind the business — the world I learned to move in.</div>
 
     <h2>On stage</h2>
     <div class="vidwrap">
@@ -95,7 +135,7 @@
 </main>
 
 <footer class="wrap">
-  <a href="case-llc.html">DM LLC</a><a href="case-bsi.html">BSI Global</a><a href="https://dyriquemendoza.com">dyriquemendoza.com</a>
+  <a href="case-llc.html">DM LLC</a><a href="case-bsi.html">BSI Global</a><a href="case-community.html">Community</a><a href="https://dyriquemendoza.com">dyriquemendoza.com</a>
 </footer>
 </body>
 </html>
