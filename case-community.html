@@ -16,17 +16,24 @@
   .topbar{position:absolute;top:0;left:0;right:0;z-index:3;}
   .topbar .wrap{display:flex;justify-content:space-between;align-items:center;padding:20px 26px;font-size:12px;letter-spacing:1px;text-transform:uppercase;}
   .topbar .name{color:#fff;font-weight:600;} .topbar a{color:#d7dde4;margin-left:18px;} .topbar a:hover{color:var(--gold2);}
-  .hero{position:relative;min-height:60vh;display:flex;align-items:flex-end;
+  .hero{position:relative;min-height:62vh;display:flex;align-items:flex-end;
     background:linear-gradient(180deg,rgba(8,16,26,.30) 0%,rgba(8,16,26,.70) 55%,rgba(10,20,31,1) 100%), url('proof_img/bsi_evt_5.jpg') center 26%/cover no-repeat;}
   .hero .wrap{padding-bottom:46px;}
   .eyebrow{font-size:12px;letter-spacing:4px;text-transform:uppercase;color:var(--gold2);margin-bottom:14px;}
   .hero h1{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:60px;line-height:1;margin:0 0 10px;color:#fff;}
   .hero .role{font-size:13px;letter-spacing:1px;color:#cfd6de;}
   .rule{width:54px;height:2px;background:var(--gold);margin:18px 0 0;}
-  section{padding:38px 0;}
-  .lead{font-family:'Cormorant Garamond',serif;font-size:26px;font-weight:500;font-style:italic;color:var(--cream);max-width:740px;}
-  .lead b{font-style:normal;color:var(--gold2);}
+  section{padding:42px 0;}
+  .lead{font-family:'Cormorant Garamond',serif;font-size:27px;font-weight:500;color:var(--cream);max-width:760px;}
+  .lead b{color:var(--gold2);}
+  p.story{font-size:16px;color:#c7cfd8;max-width:720px;margin:16px 0 0;}
   h2{font-size:12px;letter-spacing:3px;text-transform:uppercase;color:var(--gold);margin:40px 0 16px;font-weight:600;}
+  .band{position:relative;min-height:48vh;display:flex;align-items:center;justify-content:center;text-align:center;background-size:cover;background-position:center;margin:10px 0;}
+  .band::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,16,26,.55),rgba(8,16,26,.78));}
+  .band .inner{position:relative;max-width:760px;padding:0 26px;}
+  .band .k{font-size:12px;letter-spacing:4px;text-transform:uppercase;color:var(--gold2);margin-bottom:16px;}
+  .band .q{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:33px;line-height:1.25;color:#fff;}
+  .band .q b{font-style:normal;color:var(--gold2);}
   .item{border-left:2px solid var(--gold);padding:4px 0 4px 20px;margin-bottom:22px;}
   .item .t{font-family:'Cormorant Garamond',serif;font-size:24px;color:#fff;}
   .item .s{font-size:14px;color:var(--muted);}
@@ -36,7 +43,7 @@
   .links a:hover{background:var(--gold);color:var(--ink);}
   footer{border-top:1px solid rgba(201,162,75,.2);padding:28px 0 56px;font-size:12px;letter-spacing:1px;color:var(--muted);}
   footer a{margin-right:20px;text-transform:uppercase;}
-  @media(max-width:560px){ .hero h1{font-size:42px;} }
+  @media(max-width:560px){ .hero h1{font-size:42px;} .band .q{font-size:25px;} }
 </style>
 </head>
 <body>
@@ -54,9 +61,21 @@
 
 <main class="wrap">
   <section>
-    <p class="lead">From the block to the boardroom — and <b>back to the block.</b> Keynotes, youth mentorship,
-      and real community work for the next generation.</p>
+    <p class="lead">From the block to the boardroom — and <b>back to the block.</b></p>
+    <p class="story">Everything I learn in those rooms, I bring home. I keynote youth summits, mentor
+      first-generation founders, and teach the kids who come from where I come from how to build businesses,
+      credit, and ownership. I've been featured on <b>7News</b> for it. This is the whole point — the climb only
+      counts if you reach back.</p>
+  </section>
+</main>
 
+<div class="band" style="background-image:url('proof_img/lux_palms.jpg');"><div class="inner">
+  <div class="k">Home</div>
+  <div class="q">Miami raised me.<br>I'm building the <b>next generation</b> right here.</div>
+</div></div>
+
+<main class="wrap">
+  <section>
     <h2>Highlights</h2>
     <div class="item">
       <div class="t">Keynote — U-Turn Youth Consulting Youth Summit (2025)</div>

@@ -16,17 +16,24 @@
   .topbar{position:absolute;top:0;left:0;right:0;z-index:3;}
   .topbar .wrap{display:flex;justify-content:space-between;align-items:center;padding:20px 26px;font-size:12px;letter-spacing:1px;text-transform:uppercase;}
   .topbar .name{color:#fff;font-weight:600;} .topbar a{color:#d7dde4;margin-left:18px;} .topbar a:hover{color:var(--gold2);}
-  .hero{position:relative;min-height:62vh;display:flex;align-items:flex-end;
+  .hero{position:relative;min-height:64vh;display:flex;align-items:flex-end;
     background:linear-gradient(180deg,rgba(8,16,26,.30) 0%,rgba(8,16,26,.70) 55%,rgba(10,20,31,1) 100%), url('proof_img/bsi_evt_3.jpg') center 28%/cover no-repeat;}
   .hero .wrap{padding-bottom:46px;}
   .eyebrow{font-size:12px;letter-spacing:4px;text-transform:uppercase;color:var(--gold2);margin-bottom:14px;}
   .hero h1{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:64px;line-height:1;margin:0 0 10px;color:#fff;}
   .hero .role{font-size:13px;letter-spacing:1px;color:#cfd6de;}
   .rule{width:54px;height:2px;background:var(--gold);margin:18px 0 0;}
-  section{padding:40px 0;}
-  .lead{font-family:'Cormorant Garamond',serif;font-size:26px;font-weight:500;font-style:italic;color:var(--cream);max-width:740px;}
-  .lead b{font-style:normal;color:var(--gold2);}
+  section{padding:42px 0;}
+  .lead{font-family:'Cormorant Garamond',serif;font-size:27px;font-weight:500;color:var(--cream);max-width:760px;}
+  .lead b{color:var(--gold2);}
+  p.story{font-size:16px;color:#c7cfd8;max-width:720px;margin:16px 0 0;}
   h2{font-size:12px;letter-spacing:3px;text-transform:uppercase;color:var(--gold);margin:40px 0 16px;font-weight:600;}
+  .band{position:relative;min-height:50vh;display:flex;align-items:center;justify-content:center;text-align:center;background-size:cover;background-position:center;margin:10px 0;}
+  .band::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,16,26,.60),rgba(8,16,26,.80));}
+  .band .inner{position:relative;max-width:760px;padding:0 26px;}
+  .band .k{font-size:12px;letter-spacing:4px;text-transform:uppercase;color:var(--gold2);margin-bottom:16px;}
+  .band .q{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:33px;line-height:1.25;color:#fff;}
+  .band .q b{font-style:normal;color:var(--gold2);}
   .chips{display:flex;flex-wrap:wrap;gap:10px;}
   .chip{border:1px solid rgba(201,162,75,.4);color:var(--cream);border-radius:40px;padding:8px 18px;font-size:13px;}
   .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;}
@@ -36,17 +43,15 @@
   .deal .k{font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--gold2);}
   .deal .t{font-family:'Cormorant Garamond',serif;font-size:24px;color:#fff;margin:6px 0 2px;}
   .deal .s{font-size:13px;color:var(--muted);}
-  .links a{display:inline-block;border:1px solid rgba(201,162,75,.4);padding:11px 20px;margin:0 10px 10px 0;font-size:13px;letter-spacing:1px;text-transform:uppercase;color:var(--cream);transition:.2s;}
-  .links a:hover{background:var(--gold);color:var(--ink);}
   footer{border-top:1px solid rgba(201,162,75,.2);padding:28px 0 56px;font-size:12px;letter-spacing:1px;color:var(--muted);}
   footer a{margin-right:20px;text-transform:uppercase;}
-  @media(max-width:560px){ .hero h1{font-size:44px;} }
+  @media(max-width:560px){ .hero h1{font-size:44px;} .band .q{font-size:25px;} }
 </style>
 </head>
 <body>
 <div class="topbar"><div class="wrap">
   <span class="name">Dyrique Mendoza</span>
-  <span><a href="case-llc.html">DM LLC</a><a href="case-ewe.html">EWE</a><a href="https://dyriquemendoza.com">Home</a></span>
+  <span><a href="case-llc.html">DM LLC</a><a href="case-ewe.html">EWE</a><a href="case-community.html">Community</a><a href="https://dyriquemendoza.com">Home</a></span>
 </div></div>
 
 <div class="hero"><div class="wrap">
@@ -58,9 +63,23 @@
 
 <main class="wrap">
   <section>
-    <p class="lead">Teaching the next generation to own the future — <b>fintech education in schools</b>, built
-      curriculum and keynotes, plus business development with <b>equity &amp; M&amp;A</b> exposure.</p>
+    <p class="lead">I taught kids in Miami how to <b>own the future</b> — before most of them could even open a
+      bank account.</p>
+    <p class="story">As Director of Community &amp; Youth Engagement, I built the "Imagine That" curriculum and ran
+      fintech workshops in schools and the community — blockchain, credit, digital ownership — made plain enough
+      for a 14-year-old to use. I built the modules and lesson plans, keynoted, grew partnerships, and on the
+      business side got hands-on with <b>equity deals and M&amp;A</b>. This is the work I'm proudest of: putting
+      real financial power in young hands.</p>
+  </section>
+</main>
 
+<div class="band" style="background-image:url('proof_img/lux_brickell.jpg');"><div class="inner">
+  <div class="k">The future they'll inherit</div>
+  <div class="q">The city skyline is the goal.<br>We're teaching the next generation to <b>own it.</b></div>
+</div></div>
+
+<main class="wrap">
+  <section>
     <h2>Skills learned &amp; used</h2>
     <div class="chips">
       <span class="chip">Curriculum &amp; modules</span><span class="chip">Workshop facilitation</span>
@@ -93,7 +112,7 @@
 </main>
 
 <footer class="wrap">
-  <a href="case-llc.html">DM LLC</a><a href="case-ewe.html">The EWE Agency</a><a href="https://dyriquemendoza.com">dyriquemendoza.com</a>
+  <a href="case-llc.html">DM LLC</a><a href="case-ewe.html">The EWE Agency</a><a href="case-community.html">Community</a><a href="https://dyriquemendoza.com">dyriquemendoza.com</a>
 </footer>
 </body>
 </html>
