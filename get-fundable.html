@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Get the Free 35 Fundable Tasks™ | Dyrique Mendoza LLC</title>
+<meta name="description" content="The exact checklist that takes any business from invisible to bankable — in the right order. Free download.">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{--navy:#12294A;--mid:#0A1B30;--gold:#C6A15B;--gold2:#E7B23E;--cream:#F4EFE6;--ink:#1c2733;--muted:#8ea6c4;}
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{font-family:'Inter',sans-serif;background:radial-gradient(1100px 650px at 50% -5%,#1b3a63,var(--navy) 55%,var(--mid));color:var(--cream);min-height:100vh;display:flex;align-items:center;justify-content:center;padding:28px 20px;line-height:1.55;}
+  .card{max-width:520px;width:100%;text-align:center;}
+  .seal{width:72px;height:72px;border-radius:50%;border:2px solid var(--gold);display:flex;align-items:center;justify-content:center;margin:0 auto 22px;}
+  .seal span{font-family:'Fraunces',serif;font-size:32px;color:var(--gold);}
+  .ey{letter-spacing:6px;text-transform:uppercase;font-size:11px;color:var(--gold);font-weight:700;margin-bottom:14px;}
+  h1{font-family:'Fraunces',serif;font-size:42px;line-height:1.04;font-weight:600;margin-bottom:14px;}
+  h1 .it{font-style:italic;color:var(--gold2);}
+  .sub{font-size:16px;color:#dbe4f0;font-weight:300;margin-bottom:24px;}
+  .bul{text-align:left;max-width:380px;margin:0 auto 26px;}
+  .bul div{padding:5px 0 5px 28px;position:relative;font-size:14.5px;color:#eaf0f7;}
+  .bul div:before{content:"✓";position:absolute;left:0;color:var(--gold2);font-weight:700;}
+  form{display:flex;flex-direction:column;gap:12px;max-width:400px;margin:0 auto;}
+  input{padding:15px 18px;border-radius:6px;border:1px solid rgba(198,161,91,.5);background:rgba(255,255,255,.06);color:#fff;font-size:16px;font-family:inherit;}
+  input::placeholder{color:#9fb2c9;}
+  input:focus{outline:none;border-color:var(--gold2);background:rgba(255,255,255,.1);}
+  button{padding:16px 20px;border:none;border-radius:6px;background:linear-gradient(135deg,var(--gold2),var(--gold));color:var(--navy);font-size:16px;font-weight:700;font-family:inherit;cursor:pointer;letter-spacing:.3px;transition:transform .15s,filter .15s;}
+  button:hover{transform:translateY(-1px);filter:brightness(1.05);}
+  button:disabled{opacity:.7;cursor:default;}
+  .fine{font-size:12px;color:var(--muted);margin-top:12px;}
+  .fine a{color:var(--gold);text-decoration:none;}
+  /* success */
+  #done{display:none;}
+  #done.on{display:block;}
+  #form-wrap.off{display:none;}
+  .dl{display:inline-block;margin-top:8px;padding:16px 28px;background:linear-gradient(135deg,var(--gold2),var(--gold));color:var(--navy);font-weight:700;border-radius:6px;text-decoration:none;font-size:16px;}
+  .next{margin-top:26px;font-size:14px;color:#cdd8e6;}
+  .next a{color:var(--gold2);text-decoration:none;font-weight:600;}
+  @media(max-width:480px){h1{font-size:34px;}}
+</style></head>
+<body>
+<div class="card">
+  <div class="seal"><span>DM</span></div>
+  <div class="ey">Free Download</div>
+
+  <div id="form-wrap">
+    <h1>The 35 Fundable<br>Tasks<span class="it">™</span></h1>
+    <p class="sub">The exact checklist that takes any business from <b>invisible to bankable</b> — in the right order. Free.</p>
+    <div class="bul">
+      <div>All 6 phases, 35 steps — the real order lenders check</div>
+      <div>Where most founders get denied (and how to skip it)</div>
+      <div>The fraud traps to avoid (CPNs, "guaranteed funding")</div>
+    </div>
+    <form id="f" onsubmit="return grab(event)">
+      <input id="email" type="email" required placeholder="Your best email" autocomplete="email">
+      <button id="btn" type="submit">Send Me the Free Checklist →</button>
+    </form>
+    <p class="fine">Instant download. No spam — unsubscribe anytime.</p>
+  </div>
+
+  <div id="done">
+    <h1>You're in. 🎉</h1>
+    <p class="sub">Check your inbox — and grab it right now:</p>
+    <a class="dl" href="35-fundable-tasks-checklist.pdf" download>⬇ Download the 35 Fundable Tasks</a>
+    <div class="next">Ready to actually build it?<br><a href="fundable-tasks.html">Get the full System →</a> &nbsp;·&nbsp; <a href="billionaires-club.html">Join the Club →</a></div>
+  </div>
+</div>
+
+<script>
+function grab(e){
+  e.preventDefault();
+  var email=document.getElementById('email').value.trim();
+  var btn=document.getElementById('btn');
+  btn.disabled=true; btn.textContent='Sending…';
+  // Klaviyo client subscription (public) — list VZc6w6
+  try{
+    fetch('https://a.klaviyo.com/client/subscriptions/?company_id=VPkjLW',{
+      method:'POST',
+      headers:{'Content-Type':'application/json','revision':'2024-10-15'},
+      body:JSON.stringify({data:{type:'subscription',attributes:{profile:{data:{type:'profile',attributes:{email:email}}}},relationships:{list:{data:{type:'list',id:'VZc6w6'}}}}})
+    }).catch(function(){});
+  }catch(err){}
+  // Always deliver — never block the value on the capture (low friction)
+  document.getElementById('form-wrap').classList.add('off');
+  document.getElementById('done').classList.add('on');
+  return false;
+}
+</script>
+</body></html>
