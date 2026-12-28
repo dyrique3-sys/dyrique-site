@@ -47,6 +47,14 @@ img{display:block;max-width:100%}
 .proof b{color:var(--gold2)}
 .rule{width:44px;height:2px;background:var(--gold);margin:30px auto 24px;opacity:.8}
 
+/* PROOF STRIP */
+.proof-label{text-align:center;font-size:10.5px;letter-spacing:2.5px;text-transform:uppercase;color:var(--gold);font-weight:600;margin-top:22px}
+.proofstrip{display:flex;gap:10px;overflow-x:auto;padding:14px 22px 6px;margin:0 -22px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.proofstrip::-webkit-scrollbar{display:none}
+.pfi{flex:0 0 auto;width:116px}
+.pfi img{width:116px;height:148px;object-fit:cover;border-radius:5px;border:1px solid var(--line);filter:saturate(1.02)}
+.pfi .cap{font-size:10px;color:var(--muted);text-align:center;margin-top:6px;letter-spacing:.4px}
+
 /* LINK CARDS */
 .links{display:flex;flex-direction:column;gap:14px}
 .card{display:flex;align-items:center;gap:16px;padding:18px 20px;border:1px solid var(--line);border-radius:4px;background:linear-gradient(180deg,rgba(244,239,230,.055),rgba(244,239,230,.02));transition:transform .25s ease,border-color .25s ease,background .25s ease}
@@ -87,6 +95,16 @@ img{display:block;max-width:100%}
     <p class="bio rv d2">Teaching the next generation to build wealth, credit &amp; real businesses — from Miami.</p>
     <div class="proof rv d2"><b>★</b> As seen on 7News</div>
   </section>
+
+  <div class="proof-label rv d2">The proof</div>
+  <div class="proofstrip rv d2">
+    <div class="pfi"><img src="media/cred-speaking.jpg" alt="On stage"><div class="cap">On stage</div></div>
+    <div class="pfi"><img src="media/hero-camp.jpg" alt="Youth camp"><div class="cap">Youth camp · 7News</div></div>
+    <div class="pfi"><img src="media/cred-community.jpg" alt="Giving back"><div class="cap">Giving back</div></div>
+    <div class="pfi"><img src="media/cred-degree.jpg" alt="Full Sail grad"><div class="cap">Full Sail grad</div></div>
+    <div class="pfi"><img src="media/case-elev8.jpg" alt="Client builds"><div class="cap">Client builds</div></div>
+    <div class="pfi"><img src="media/speak-event.jpg" alt="Speaking"><div class="cap">Speaking</div></div>
+  </div>
 
   <div class="rule rv d2"></div>
 
