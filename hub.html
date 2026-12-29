@@ -3,440 +3,82 @@
 <head>
 <meta charset="utf-8"><script async src="https://www.googletagmanager.com/gtag/js?id=G-CK3XS3T1F2"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-CK3XS3T1F2');</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Dyrique Mendoza — Entrepreneur · Speaker · Brand Builder</title>
-<meta name="description" content="Dyrique Mendoza — from the block to the boardroom. Brickell-based, building brands, speaking on stages, featured on 7News. See the proof, then pick your direction.">
-<meta property="og:title" content="Dyrique Mendoza — From the Block to the Boardroom">
-<meta property="og:description" content="Brickell. Building brands for the next generation. See the proof.">
+<title>Dyrique Mendoza — From the Block to the Boardroom</title>
+<meta name="description" content="Dyrique Mendoza — teaching the next generation to build wealth. Featured on 7News. Start here.">
+<meta property="og:title" content="Dyrique Mendoza">
 <meta property="og:image" content="og-image.jpg">
-<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--navy:#12294A;--midnight:#0A1B30;--black:#050c17;--gold:#C6A15B;--gold2:#E7B23E;--cream:#F4EFE6;--muted:rgba(244,239,230,.6);--line:rgba(244,239,230,.13)}
+:root{--navy:#12294A;--midnight:#0A1B30;--black:#060d18;--gold:#C6A15B;--gold2:#E7B23E;--cream:#F4EFE6;--muted:rgba(244,239,230,.58);--line:rgba(244,239,230,.12)}
 *{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{font-family:'Inter',system-ui,sans-serif;background:var(--black);color:var(--cream);-webkit-font-smoothing:antialiased;line-height:1.5;overflow-x:hidden}
-.serif{font-family:'Fraunces',Georgia,serif}
+body{font-family:'Inter',system-ui,sans-serif;background:
+  radial-gradient(900px 500px at 50% -5%,rgba(198,161,91,.14),transparent 60%),
+  linear-gradient(180deg,var(--midnight),var(--black));
+  background-attachment:fixed;color:var(--cream);-webkit-font-smoothing:antialiased;line-height:1.5;min-height:100vh}
 a{color:inherit;text-decoration:none}
-img,video{display:block;max-width:100%}
-.page{max-width:560px;margin:0 auto;position:relative;background:var(--black)}
+.wrap{max-width:400px;margin:0 auto;padding:56px 26px 48px;text-align:center}
 
-/* ambient animated glow */
-.glowbg{position:fixed;inset:0;z-index:0;pointer-events:none;background:
-  radial-gradient(500px 380px at 20% 8%,rgba(198,161,91,.16),transparent 60%),
-  radial-gradient(520px 420px at 85% 55%,rgba(18,41,74,.55),transparent 60%),
-  radial-gradient(460px 360px at 15% 92%,rgba(231,178,62,.1),transparent 60%);
-  animation:drift 14s ease-in-out infinite alternate}
-@keyframes drift{to{transform:translate3d(0,-20px,0) scale(1.06)}}
-.page>*{position:relative;z-index:1}
+/* identity */
+.avatar{width:128px;height:128px;border-radius:50%;object-fit:cover;object-position:center 22%;margin:0 auto;display:block;border:1.5px solid rgba(198,161,91,.6);box-shadow:0 20px 60px rgba(0,0,0,.55)}
+.name{font-family:'Fraunces',serif;font-size:27px;font-weight:600;letter-spacing:.3px;margin-top:20px}
+.handle{font-size:13px;color:var(--muted);margin-top:4px}
+.tag{font-size:12px;letter-spacing:2.5px;text-transform:uppercase;color:var(--gold2);font-weight:600;margin-top:14px}
+.bio{font-size:14px;color:var(--muted);margin-top:12px;max-width:320px;margin-left:auto;margin-right:auto;line-height:1.55}
+.proof{display:inline-flex;align-items:center;gap:7px;margin-top:16px;padding:5px 13px;border:1px solid var(--line);border-radius:100px;font-size:10.5px;letter-spacing:1.5px;text-transform:uppercase;color:var(--cream)}
+.proof b{color:var(--gold2)}
 
-/* reveal */
-.rv{opacity:0;transform:translateY(26px);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1)}
-.rv.in{opacity:1;transform:none}
-.rv.d1{transition-delay:.08s}.rv.d2{transition-delay:.16s}.rv.d3{transition-delay:.24s}
-@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}.glowbg{animation:none}}
-
-/* HERO */
-.hero{position:relative;height:430px;overflow:hidden;border-bottom:1px solid var(--line)}
-.hero .slides{position:absolute;inset:0}
-.hero .slides img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 22%;opacity:0;transition:opacity 1.5s ease}
-.hero .slides img.active{opacity:1;animation:kb 9s ease-in-out infinite alternate}
-@keyframes kb{to{transform:scale(1.09)}}
-.hero .scrim{position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,12,23,.25) 0%,rgba(5,12,23,.2) 45%,rgba(5,12,23,.92) 100%)}
-.hero .beam{position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,transparent,var(--gold2),transparent);background-size:50% 100%;animation:sweep 3.5s linear infinite}
-@keyframes sweep{0%{background-position:-50% 0}100%{background-position:150% 0}}
-.hero .htxt{position:absolute;left:0;right:0;bottom:26px;text-align:center;padding:0 24px}
-.hero .pre{font-size:11px;letter-spacing:4px;text-transform:uppercase;color:var(--gold2);font-weight:700;opacity:0;animation:up .7s .2s forwards}
-.hero h1{font-family:'Fraunces',serif;font-size:36px;font-weight:700;letter-spacing:.5px;line-height:1.02;margin-top:8px;opacity:0;animation:up .7s .4s forwards;text-shadow:0 2px 30px rgba(0,0,0,.6)}
-.hero .tl{font-size:13px;letter-spacing:2px;text-transform:uppercase;color:var(--cream);margin-top:10px;font-weight:600;opacity:0;animation:up .7s .6s forwards}
-.hero .tl b{color:var(--gold2)}
-@keyframes up{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
-.scrollcue{position:absolute;bottom:8px;left:50%;transform:translateX(-50%);color:var(--gold2);font-size:18px;animation:bob 1.6s ease-in-out infinite}
-@keyframes bob{50%{transform:translate(-50%,6px)}}
-
-/* STATS */
-.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border-bottom:1px solid var(--line)}
-.st{background:var(--black);padding:20px 6px;text-align:center}
-.st .num{font-family:'Fraunces',serif;font-size:26px;font-weight:700;color:var(--gold2);line-height:1}
-.st .lab{font-size:9.5px;letter-spacing:.8px;text-transform:uppercase;color:var(--muted);margin-top:6px}
-
-/* section */
-section{padding:48px 22px}
-.eye{text-align:center;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--gold);font-weight:700;margin-bottom:10px}
-.h2{font-family:'Fraunces',serif;text-align:center;font-size:27px;font-weight:600;line-height:1.1;letter-spacing:.2px}
-.h2 i{color:var(--gold2);font-style:italic}
-.sub{text-align:center;color:var(--muted);font-size:14px;margin-top:10px;font-weight:300;max-width:420px;margin-left:auto;margin-right:auto}
-
-/* case studies */
-.cases{display:flex;flex-direction:column;gap:18px;margin-top:26px}
-.case{border:1px solid var(--line);overflow:hidden;background:rgba(244,239,230,.03);transition:.25s}
-.case:hover{border-color:rgba(198,161,91,.55);box-shadow:0 24px 60px -40px rgba(198,161,91,.6);transform:translateY(-3px)}
-.case .shot{position:relative;height:180px;overflow:hidden;background:#000}
-.case .shot img{width:100%;height:100%;object-fit:cover;object-position:top center;transition:.5s}
-.case:hover .shot img{transform:scale(1.05)}
-.case .shot .badge{position:absolute;top:12px;left:12px;background:var(--gold);color:var(--midnight);font-size:10px;font-weight:800;letter-spacing:1px;text-transform:uppercase;padding:5px 11px}
-.case .cb{padding:18px 20px}
-.case h3{font-family:'Fraunces',serif;font-size:19px;font-weight:600}
-.case p{font-size:13.5px;color:var(--muted);margin-top:5px;font-weight:300}
-.case .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
-.case .tags span{font-size:10px;letter-spacing:.4px;color:var(--gold2);border:1px solid rgba(198,161,91,.35);border-radius:100px;padding:3px 9px}
-
-/* video reel */
-.reel{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:26px}
-.vid{position:relative;overflow:hidden;border:1px solid var(--line);background:#000}
-.vid video{width:100%;aspect-ratio:9/16;object-fit:cover}
-.vid .lab{position:absolute;left:0;right:0;bottom:0;padding:10px;background:linear-gradient(transparent,rgba(5,12,23,.9));font-size:11px;font-weight:600}
-.pulse{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--gold2);margin-right:6px;animation:pz 1.4s infinite}
-@keyframes pz{50%{opacity:.3;transform:scale(.7)}}
-
-/* journey */
-.jr{margin-top:24px;display:flex;flex-direction:column;gap:14px}
-.pf{display:flex;gap:14px;align-items:flex-start;border-left:2px solid var(--gold);padding:2px 0 2px 16px}
-.pf .yr{font-size:10.5px;color:var(--gold2);font-weight:700;letter-spacing:.5px;min-width:62px;padding-top:3px}
-.pf b{font-family:'Fraunces',serif;font-size:15px;display:block}
-.pf span{font-size:13px;color:var(--muted);font-weight:300}
-
-/* funnels */
-.links{margin-top:26px;display:flex;flex-direction:column;gap:12px}
-.ln{display:flex;align-items:center;gap:14px;background:rgba(244,239,230,.055);border:1px solid var(--line);padding:16px 18px;transition:.18s}
-.ln:hover,.ln:active{background:rgba(244,239,230,.1);transform:translateY(-2px);border-color:rgba(198,161,91,.5)}
-.ln .emo{font-size:20px;width:24px;text-align:center}
-.ln .t{flex:1}.ln .t b{font-family:'Fraunces',serif;font-size:16px;font-weight:600;display:block}
-.ln .t span{font-size:12px;color:var(--muted);font-weight:300}
-.ln .arr{color:var(--gold)}
-.ln .price{font-size:11px;font-weight:700;color:var(--gold2)}
-.ln.feat{background:linear-gradient(100deg,rgba(198,161,91,.2),rgba(231,178,62,.08));border-color:var(--gold);animation:halo 3s ease-in-out infinite}
-@keyframes halo{50%{box-shadow:0 0 26px -6px rgba(231,178,62,.5)}}
-
-/* credentials */
-.credband{margin-top:20px;border:1px solid rgba(198,161,91,.4);background:rgba(198,161,91,.08);padding:14px 16px;text-align:center;font-size:12.5px;color:var(--cream);font-weight:500;letter-spacing:.3px;line-height:1.7}
-.credband b{color:var(--gold2)}
-.degfeat{margin-top:18px;display:flex;gap:16px;align-items:center;border:1px solid rgba(198,161,91,.4);background:rgba(198,161,91,.06);padding:16px}
-.degfeat img{width:132px;height:176px;object-fit:cover;object-position:center top;border:2px solid var(--gold);flex-shrink:0}
-.degfeat .dt b{font-family:'Fraunces',serif;font-size:19px;color:var(--gold2);display:block;line-height:1.1}
-.degfeat .dt .dg{font-size:13px;color:var(--cream);font-weight:500;display:block;margin-top:7px}
-.degfeat .dt .db{font-size:12.5px;color:var(--muted);font-weight:300;display:block;margin-top:9px;line-height:1.6}
-@media(max-width:430px){.degfeat{flex-direction:column;text-align:center}.degfeat img{width:160px;height:214px}}
-.bookme{display:block;text-align:center;margin:22px auto 0;border:1px solid var(--gold);background:linear-gradient(100deg,rgba(198,161,91,.22),rgba(231,178,62,.09));color:var(--cream);padding:15px;font-family:'Fraunces',serif;font-size:17px;letter-spacing:.3px;transition:.2s}
-.bookme:hover,.bookme:active{background:var(--gold);color:var(--midnight);transform:translateY(-2px)}
-/* call tiers */
-.tiers{margin-top:22px;display:flex;flex-direction:column;gap:12px}
-.tier{border:1px solid var(--line);background:rgba(244,239,230,.03);padding:18px 20px;transition:.2s;display:block}
-.tier:hover,.tier:active{border-color:rgba(198,161,91,.55);transform:translateY(-2px);box-shadow:0 20px 50px -40px rgba(198,161,91,.7)}
-.tier.mid{border-color:var(--gold);background:linear-gradient(100deg,rgba(198,161,91,.14),rgba(231,178,62,.05))}
-.tier .th{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
-.tier .tn{font-family:'Fraunces',serif;font-size:18px;font-weight:600}
-.tier .tp{font-family:'Fraunces',serif;font-size:21px;color:var(--gold2);white-space:nowrap}
-.tier .tp small{font-size:12px;color:var(--muted)}
-.tier .td{font-size:13px;color:var(--muted);font-weight:300;margin-top:7px;line-height:1.55}
-.tier .tb{display:inline-flex;align-items:center;gap:6px;margin-top:13px;border:1px solid rgba(198,161,91,.6);padding:8px 15px;font-size:11.5px;font-weight:700;letter-spacing:.6px;text-transform:uppercase;color:var(--gold2)}
-.tier:hover .tb{background:var(--gold);color:var(--midnight);border-color:var(--gold)}
-.tier .pop{font-size:9.5px;letter-spacing:1px;text-transform:uppercase;color:var(--midnight);background:var(--gold);padding:2px 8px;font-weight:800;margin-left:8px;vertical-align:middle}
-.freeintro{text-align:center;margin-top:16px;font-size:12.5px;color:var(--muted)}
-.freeintro a{color:var(--gold2);border-bottom:1px solid rgba(198,161,91,.4)}
-.pgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:14px}
-.pgrid figure{position:relative;overflow:hidden;border:1px solid var(--line);background:#000}
-.pgrid img{width:100%;height:150px;object-fit:cover;transition:.4s}
-.pgrid figure:hover img{transform:scale(1.06)}
-.pgrid figcaption{position:absolute;left:0;right:0;bottom:0;padding:8px 10px;background:linear-gradient(transparent,rgba(5,12,23,.92));font-size:10px;font-weight:600;letter-spacing:.3px;text-transform:uppercase}
-/* pillars */
-.pillars{margin-top:22px;display:flex;flex-direction:column;gap:13px}
-.pil{display:flex;gap:14px;align-items:flex-start;border-left:2px solid var(--gold);padding:4px 0 4px 15px}
-.pil .pio{font-size:21px;width:26px;text-align:center;flex-shrink:0;line-height:1.2}
-.pil b{font-family:'Fraunces',serif;font-size:16px;display:block}
-.pil span{font-size:13px;color:var(--muted);font-weight:300}
-/* hub feature image (car / speaking) — shows full photo + rotates */
-.fimg{margin-top:18px;position:relative;width:100%;aspect-ratio:3/4;overflow:hidden;border:1px solid var(--line);background:#06101d}
-.fimg .fslide{position:absolute;inset:0;opacity:0;transition:opacity 1.2s ease}
-.fimg .fslide.on{opacity:1}
-.fimg img{width:100%;height:100%;object-fit:contain}
-.fimg .badge{position:absolute;top:12px;left:12px;background:var(--gold);color:var(--midnight);font-size:10px;font-weight:800;letter-spacing:1px;text-transform:uppercase;padding:5px 11px;z-index:3}
+/* links — uniform, clean, premium */
+.links{margin-top:34px;display:flex;flex-direction:column;gap:13px}
+.btn{position:relative;display:block;padding:17px 20px;border:1px solid var(--line);border-radius:14px;background:rgba(244,239,230,.055);font-size:15px;font-weight:600;letter-spacing:.2px;transition:transform .2s ease,background .2s ease,border-color .2s ease}
+.btn:hover{transform:translateY(-2px);background:rgba(244,239,230,.1);border-color:rgba(198,161,91,.45)}
+.btn:active{transform:scale(.99)}
+.btn.primary{background:linear-gradient(100deg,var(--gold),var(--gold2));color:var(--midnight);border-color:transparent;font-weight:700}
+.btn.primary:hover{filter:brightness(1.05);background:linear-gradient(100deg,var(--gold),var(--gold2))}
+.btn .sm{display:block;font-size:11.5px;font-weight:500;letter-spacing:.2px;color:var(--muted);margin-top:3px}
+.btn.primary .sm{color:rgba(10,27,48,.7)}
 
 /* socials */
-.div{text-align:center;color:var(--muted);font-size:11px;letter-spacing:2px;text-transform:uppercase;margin:16px 0}
-.socials{display:flex;justify-content:center;flex-wrap:wrap;gap:11px}
-.soc{width:44px;height:44px;border:1px solid var(--line);display:flex;align-items:center;justify-content:center;transition:.18s;background:rgba(244,239,230,.04)}
-.soc:hover{background:var(--gold);border-color:var(--gold);transform:translateY(-3px)}
-.soc:hover svg{fill:var(--midnight)}.soc svg{width:18px;height:18px;fill:var(--cream);transition:.18s}
-.topsoc{padding:22px 22px 10px;border-bottom:1px solid var(--line)}
-.tslab{text-align:center;font-size:10px;letter-spacing:3px;text-transform:uppercase;color:var(--muted);margin-bottom:13px}
+.socials{display:flex;justify-content:center;gap:18px;margin-top:32px}
+.socials a{width:44px;height:44px;border:1px solid var(--line);border-radius:50%;display:flex;align-items:center;justify-content:center;transition:.2s}
+.socials a:hover{transform:translateY(-3px);border-color:var(--gold);background:rgba(198,161,91,.12)}
+.socials svg{width:19px;height:19px;fill:var(--cream)}
+.socials a:hover svg{fill:var(--gold2)}
 
-/* press badge */
-.press{display:flex;flex-direction:column;align-items:center;gap:10px;padding:22px 20px 4px}
-.press .plab{font-size:10px;letter-spacing:3px;text-transform:uppercase;color:var(--muted);font-weight:700}
-.pbadge{display:inline-flex;align-items:center;gap:11px;border:1px solid rgba(198,161,91,.4);background:rgba(244,239,230,.04);padding:11px 18px;transition:.2s}
-.pbadge:hover,.pbadge:active{border-color:var(--gold);background:rgba(198,161,91,.1);transform:translateY(-2px)}
-.pbadge .seven{width:30px;height:30px;background:#E2231A;color:#fff;font-family:'Fraunces',serif;font-weight:700;font-size:19px;display:flex;align-items:center;justify-content:center;line-height:1;flex-shrink:0}
-.pbadge .pt b{font-family:'Fraunces',serif;font-size:15px;font-weight:600;display:block;line-height:1.1}
-.pbadge .pt span{font-size:10.5px;color:var(--muted);letter-spacing:.5px}
-.pbadge .arr{color:var(--gold);font-size:13px}
-/* google reviews */
-.greviews{margin-top:28px;border:1px solid var(--line);background:rgba(244,239,230,.035);padding:24px 20px;text-align:center}
-.greviews .gtop{display:flex;align-items:center;justify-content:center;gap:9px}
-.greviews .glogo{width:22px;height:22px}
-.greviews .gname{font-size:13px;font-weight:700;letter-spacing:.3px;color:var(--cream)}
-.greviews .gstars{color:#FBBC05;font-size:20px;letter-spacing:4px;margin-top:10px}
-.greviews .gsub{font-size:12.5px;color:var(--muted);margin-top:7px;font-weight:300}
-.greviews .gbtns{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:16px}
-.gbtn{border:1px solid rgba(198,161,91,.5);padding:11px 18px;font-size:11.5px;font-weight:700;letter-spacing:.6px;text-transform:uppercase;color:var(--cream);transition:.18s}
-.gbtn:hover,.gbtn:active{background:var(--gold);border-color:var(--gold);color:var(--midnight);transform:translateY(-2px)}
-.gbtn.solid{background:rgba(198,161,91,.14)}
-/* mission strip */
-.mission{text-align:center;padding:18px 24px 2px}
-.mission .mtag{font-family:'Fraunces',serif;font-size:16.5px;color:var(--cream);line-height:1.45}
-.mission .mtag b{color:var(--gold2);font-style:italic;font-weight:600}
-.mission .msub{font-size:10px;letter-spacing:2.5px;text-transform:uppercase;color:var(--gold);margin-top:9px;font-weight:700}
-/* closing CTA band */
-.finalcta{margin-top:10px;padding:50px 24px 56px;text-align:center;background:linear-gradient(180deg,rgba(198,161,91,.12),transparent);border-top:1px solid var(--line)}
-.finalcta h2{font-family:'Fraunces',serif;font-size:28px;font-weight:600;line-height:1.14}
-.finalcta h2 i{color:var(--gold2);font-style:italic}
-.finalcta p{color:var(--muted);font-size:13.5px;margin-top:11px;font-weight:300;max-width:380px;margin-left:auto;margin-right:auto}
-.finalcta .fbtn{display:inline-block;margin-top:24px;background:var(--gold);color:var(--midnight);font-family:'Fraunces',serif;font-weight:600;font-size:17px;padding:16px 34px;transition:.2s}
-.finalcta .fbtn:hover{background:var(--gold2);transform:translateY(-2px)}
-.finalcta .scarce{margin-top:15px;font-size:11.5px;letter-spacing:.4px;color:var(--gold2);font-weight:600}
-.finalcta .scarce .dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:#4ade80;margin-right:7px;animation:pz 1.4s infinite;vertical-align:middle}
-/* floating CTA */
-.floatcta{position:fixed;left:50%;bottom:16px;transform:translateX(-50%) translateY(130px);z-index:60;background:var(--gold);color:var(--midnight);font-weight:800;font-size:14px;letter-spacing:.3px;padding:14px 28px;box-shadow:0 16px 44px -10px rgba(231,178,62,.65);transition:transform .45s cubic-bezier(.2,.7,.2,1);white-space:nowrap}
-.floatcta.show{transform:translateX(-50%) translateY(0)}
-.floatcta:hover{background:var(--gold2)}
-.foot{text-align:center;padding:36px 22px 46px;color:var(--muted);font-size:12px}
-.foot .line{color:var(--gold2);font-family:'Fraunces',serif;font-style:italic;font-size:17px;margin-bottom:10px}
-.todo{margin:22px 22px 0;background:rgba(231,178,62,.09);border:1px solid rgba(231,178,62,.3);color:var(--gold2);font-size:11px;padding:9px 13px;text-align:center;border-radius:4px}
+.foot{margin-top:30px;font-size:11px;letter-spacing:.8px;color:var(--muted)}
+.foot .sig{font-family:'Fraunces',serif;font-style:italic;color:rgba(244,239,230,.75);font-size:13px;margin-bottom:6px}
 </style>
 </head>
 <body>
-<div class="glowbg"></div>
-<div class="page">
+<main class="wrap">
 
-  <!-- HERO -->
-  <div class="hero">
-    <div class="slides">
-      <img class="active" src="media/hero-set.jpg" alt="Dyrique Mendoza" style="object-position:55% 10%">
-      <img src="media/dm-tux.jpg" alt="Dyrique Mendoza in a tuxedo" style="object-position:center 12%">
-      <img src="media/hero-suit.jpg" alt="Dyrique Mendoza" style="object-position:center 8%">
-      <img src="media/dm-throwback.jpg" alt="Dyrique Mendoza" style="object-position:center 20%">
-      <img src="media/hero-camp.jpg" alt="Dyrique Mendoza with students" style="object-position:center 30%">
-    </div>
-    <div class="scrim"></div><div class="beam"></div>
-    <div class="htxt">
-      <div class="pre">This is</div>
-      <h1>Dyrique Mendoza</h1>
-      <div class="tl">From the <b>block</b> to the <b>boardroom</b></div>
-    </div>
-    <div class="scrollcue">↓</div>
-  </div>
+  <img class="avatar" src="media/hero-suit.jpg" alt="Dyrique Mendoza">
+  <h1 class="name">Dyrique Mendoza</h1>
+  <div class="handle">@dyrique.mendoza</div>
+  <div class="tag">From the block to the boardroom</div>
+  <p class="bio">Teaching the next generation to build wealth, credit &amp; real businesses — from Miami.</p>
+  <div class="proof"><b>★</b> As Seen on 7News</div>
 
-  <!-- SOCIALS (top) -->
-  <div class="topsoc">
-    <div class="tslab">Follow the journey</div>
-    <div class="socials rv">
-      <a class="soc" href="https://instagram.com/dyrique.mendoza" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 1.8.3 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.1.4.3 1 .4 2.2.1 1.3.1 1.7.1 4.9s0 3.6-.1 4.9c-.1 1.2-.3 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.1-1 .3-2.2.4-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-1.8-.3-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.1-.4-.3-1-.4-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.9c.1-1.2.3-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.1 1-.3 2.2-.4C8.4 2.2 8.8 2.2 12 2.2zm0 3.2A6.6 6.6 0 1012 18.6 6.6 6.6 0 0012 5.4zm0 10.9A4.3 4.3 0 1112 7.7a4.3 4.3 0 010 8.6zM18.9 5a1.5 1.5 0 11-3 0 1.5 1.5 0 013 0z"/></svg></a>
-      <a class="soc" href="https://youtube.com/@DyriqueMendoza" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24"><path d="M23 7.5a3 3 0 00-2.1-2.1C19 4.9 12 4.9 12 4.9s-7 0-8.9.5A3 3 0 001 7.5 31 31 0 00.5 12 31 31 0 001 16.5a3 3 0 002.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 002.1-2.1A31 31 0 0023.5 12 31 31 0 0023 7.5zM9.8 15.3V8.7l5.7 3.3z"/></svg></a>
-      <a class="soc" href="https://tiktok.com/@dyriquemendoza" target="_blank" rel="noopener" aria-label="TikTok"><svg viewBox="0 0 24 24"><path d="M16.5 3c.3 2.1 1.5 3.6 3.5 3.8V9c-1.3.1-2.5-.3-3.5-1v6.6c0 3.3-2.6 5.6-5.6 5.6A5.6 5.6 0 015.3 14a5.6 5.6 0 015.6-5.6c.3 0 .6 0 .9.1v2.6a3 3 0 00-.9-.1 3 3 0 103 3V3h2.6z"/></svg></a>
-      <a class="soc" href="https://linkedin.com/in/dyrique-mendoza-20547b241" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M4.98 3.5A2.5 2.5 0 002.5 6a2.5 2.5 0 005 0 2.5 2.5 0 00-2.52-2.5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05 4 0 4.78 2.65 4.78 6.1V21h-4v-5.5c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9V21H9z"/></svg></a>
-      <a class="soc" href="https://instagram.com/souljasteppin" target="_blank" rel="noopener" aria-label="SSK"><svg viewBox="0 0 24 24"><path d="M12 2l9 4.9v10.2L12 22l-9-4.9V6.9zm0 2.3L5 8.1v7.8l7 3.8 7-3.8V8.1z"/></svg></a>
-    </div>
-  </div>
+  <nav class="links">
+    <a class="btn primary" href="billionaires-club.html">Join The Billionaires Club<span class="sm">Free business academy for the next generation</span></a>
+    <a class="btn" href="get-fundable.html">Get the Free 35 Fundable Tasks<span class="sm">The exact steps to get fundable</span></a>
+    <a class="btn" href="shop.html">Shop — Kits, Builds &amp; Programs<span class="sm">Ebooks, websites, coaching &amp; more</span></a>
+    <a class="btn" href="contact.html">Work With Me<span class="sm">Book a call — let's build</span></a>
+  </nav>
 
-  <!-- MISSION -->
-  <div class="mission">
-    <div class="mtag">Feeling stuck? This is where you get <b>pointed in the right direction</b> — wherever you're starting from.</div>
-    <div class="msub">Start free · Build real · Scale up</div>
-  </div>
+  <nav class="socials" aria-label="Social links">
+    <a href="https://instagram.com/dyrique.mendoza" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.9.07 1.2.06 1.8.25 2.2.42.56.22.96.48 1.38.9.42.42.68.82.9 1.38.17.4.36 1 .42 2.2.07 1.3.07 1.7.07 4.9s0 3.6-.07 4.9c-.06 1.2-.25 1.8-.42 2.2a3.7 3.7 0 01-.9 1.38 3.7 3.7 0 01-1.38.9c-.4.17-1 .36-2.2.42-1.3.07-1.7.07-4.9.07s-3.6 0-4.9-.07c-1.2-.06-1.8-.25-2.2-.42a3.7 3.7 0 01-1.38-.9 3.7 3.7 0 01-.9-1.38c-.17-.4-.36-1-.42-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.07-4.9c.06-1.2.25-1.8.42-2.2.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.4-.17 1-.36 2.2-.42C8.4 2.2 8.8 2.2 12 2.2m0 1.98c-3.15 0-3.52.01-4.76.07-.9.04-1.38.2-1.7.32-.43.17-.74.37-1.06.69-.32.32-.52.63-.69 1.06-.12.32-.28.8-.32 1.7-.06 1.24-.07 1.6-.07 4.76s.01 3.52.07 4.76c.04.9.2 1.38.32 1.7.17.43.37.74.69 1.06.32.32.63.52 1.06.69.32.12.8.28 1.7.32 1.24.06 1.6.07 4.76.07s3.52-.01 4.76-.07c.9-.04 1.38-.2 1.7-.32.43-.17.74-.37 1.06-.69.32-.32.52-.63.69-1.06.12-.32.28-.8.32-1.7.06-1.24.07-1.6.07-4.76s-.01-3.52-.07-4.76c-.04-.9-.2-1.38-.32-1.7a2.86 2.86 0 00-.69-1.06 2.86 2.86 0 00-1.06-.69c-.32-.12-.8-.28-1.7-.32-1.24-.06-1.6-.07-4.76-.07m0 3.37a4.45 4.45 0 110 8.9 4.45 4.45 0 010-8.9m0 7.34a2.89 2.89 0 100-5.78 2.89 2.89 0 000 5.78m5.67-7.56a1.04 1.04 0 11-2.08 0 1.04 1.04 0 012.08 0"/></svg></a>
+    <a href="https://youtube.com/@DyriqueMendoza" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24"><path d="M23.5 6.2a3 3 0 00-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 00.5 6.2 31 31 0 000 12a31 31 0 00.5 5.8 3 3 0 002.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 002.1-2.1A31 31 0 0024 12a31 31 0 00-.5-5.8M9.6 15.6V8.4l6.3 3.6-6.3 3.6"/></svg></a>
+    <a href="https://linkedin.com/in/dyrique-mendoza-20547b241" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.42v1.56h.05c.47-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 110-4.13 2.06 2.06 0 010 4.13M7.12 20.45H3.55V9h3.57v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.22.79 24 1.77 24h20.45c.98 0 1.78-.78 1.78-1.73V1.73C24 .77 23.2 0 22.22 0"/></svg></a>
+    <a href="https://tiktok.com/@dyriquemendoza" target="_blank" rel="noopener" aria-label="TikTok"><svg viewBox="0 0 24 24"><path d="M16.6 5.82a4.28 4.28 0 01-1.06-2.82h-3.3v12.86a2.59 2.59 0 01-2.59 2.59 2.59 2.59 0 010-5.18c.27 0 .53.04.78.12V9.9a5.9 5.9 0 00-.78-.05 5.89 5.89 0 105.89 5.89V9.01a7.54 7.54 0 004.4 1.41V7.12a4.28 4.28 0 01-3.34-1.3"/></svg></a>
+  </nav>
 
-  <!-- PRESS BADGE -->
-  <div class="press rv">
-    <div class="plab">As Featured On</div>
-    <a class="pbadge" href="https://wsvn.com/news/local/miami-dade/miami-gardens-launches-dusk-to-dawn-night-camp-a-summer-entrepreneurial-program-for-children/" target="_blank" rel="noopener">
-      <span class="seven">7</span>
-      <span class="pt"><b>WSVN 7News</b><span>Miami · Youth entrepreneurship story</span></span>
-      <span class="arr">↗</span>
-    </a>
-  </div>
+  <footer class="foot">
+    <div class="sig">"From the block to the boardroom."</div>
+    © 2026 Dyrique Mendoza LLC · Miami, FL
+  </footer>
 
-  <!-- CERTIFIED TO SCALE -->
-  <section style="padding-top:8px">
-    <div class="eye rv">Certified to Scale</div>
-    <div class="h2 rv d1">Not just brands. <i>Full businesses.</i></div>
-    <div class="sub rv d2">Backed by the real thing — a degree, time working inside a bank, and years on stages and in the community.</div>
-    <div class="fimg rv"><div class="badge">🎓 Full Sail Graduate · Advanced Achievement</div>
-      <div class="fslide on"><img src="media/dm-grad.jpg" alt="Dyrique Mendoza graduating from Full Sail University — name in lights on stage"></div>
-    </div>
-    <div class="degfeat rv">
-      <img src="media/cred-degree.jpg" alt="Dyrique Mendoza holding his Full Sail University degree">
-      <div class="dt">
-        <b>Full Sail University Graduate</b>
-        <span class="dg">🎓 Business &amp; Digital Marketing</span>
-        <span class="db">The schooling to build and grow real companies — plus 🏦 real experience from inside a bank.</span>
-      </div>
-    </div>
-    <div class="pgrid rv">
-      <figure><img src="media/cred-speaking.jpg" alt="Dyrique speaking"><figcaption>On the stage</figcaption></figure>
-      <figure><img src="media/cred-community.jpg" alt="Dyrique in the community"><figcaption>In the community</figcaption></figure>
-      <figure><img src="media/cred-field.jpg" alt="Dyrique in the field"><figcaption>In the field</figcaption></figure>
-    </div>
-    <a class="bookme rv" href="https://buy.stripe.com/cNi28j7csbOi3uLap64Ja01">📅 Book Me — choose your call →</a>
-  </section>
-
-  <!-- CASE STUDIES -->
-  <section>
-    <div class="eye rv">The Proof</div>
-    <div class="h2 rv d1">He doesn't just advise. He builds <i>real businesses.</i></div>
-    <div class="sub rv d2">Not a logo — a whole working business. Brand, store, payments, the works. Live right now.</div>
-    <div class="cases">
-      <a class="case rv" href="https://www.elev8tide.com" target="_blank" rel="noopener">
-        <div class="shot"><div class="badge">Live Business ↗</div><img src="media/case-elev8.jpg" alt="Elev8tide"></div>
-        <div class="cb"><h3>ELEV8TIDE</h3><p>Built a whole wellness company — a real website, an online store taking orders, payments, and content that sells. Not just a logo. A real business.</p>
-          <div class="tags"><span>Brand</span><span>Website</span><span>Online Store</span><span>Payments</span><span>Content</span></div></div>
-      </a>
-    </div>
-  </section>
-
-  <!-- VIDEO REEL -->
-  <section style="padding-top:8px">
-    <div class="eye rv">Wait… he makes these too?</div>
-    <div class="h2 rv d1">Yeah. <i>These.</i></div>
-    <div class="sub rv d2"><span class="pulse"></span>Real brand videos — the kind most companies pay thousands for.</div>
-    <div class="reel">
-      <div class="vid rv"><video src="media/work-ad.mp4" poster="media/work-ad.jpg" autoplay muted loop playsinline></video><div class="lab">Cinematic Ad</div></div>
-      <div class="vid rv d1"><video src="media/work-ugc.mp4" poster="media/work-ugc.jpg" autoplay muted loop playsinline></video><div class="lab">Creator / UGC</div></div>
-      <div class="vid rv"><video src="media/work-packshot.mp4" poster="media/work-packshot.jpg" autoplay muted loop playsinline></video><div class="lab">Product Film</div></div>
-      <div class="vid rv d1"><video src="media/work-reel.mp4" poster="media/work-reel.jpg" autoplay muted loop playsinline></video><div class="lab">Social Reel</div></div>
-      <div class="vid rv"><video src="media/build-brickell.mp4" poster="media/build-brickell.jpg" autoplay muted loop playsinline></video><div class="lab">Block → Brickell</div></div>
-      <div class="vid rv d1"><video src="media/stage-5320.mp4" autoplay muted loop playsinline></video><div class="lab">On the Stage</div></div>
-    </div>
-    <a class="bookme rv" href="https://buy.stripe.com/cNifZ9dAQg4yc1h1SA4Ja0r">🎬 Build Your Brand With Me →</a>
-  </section>
-
-  <!-- WHAT I DO / PILLARS -->
-  <section style="padding-top:8px">
-    <div class="eye rv">From the block to the boardroom</div>
-    <div class="h2 rv d1">I build real <i>CEOs.</i></div>
-    <div class="pillars">
-      <div class="pil rv"><span class="pio">🏦</span><div><b>Banking, from the inside</b><span>I've worked inside a real bank — so I know exactly how lenders think.</span></div></div>
-      <div class="pil rv d1"><span class="pio">📈</span><div><b>Credit, made simple</b><span>Build it, fix it, grow it, and use it to unlock real money.</span></div></div>
-      <div class="pil rv d2"><span class="pio">🏛️</span><div><b>Set it up right</b><span>Your LLC or company, built the right way — the foundation under everything.</span></div></div>
-      <div class="pil rv d3"><span class="pio">🚀</span><div><b>Grow it</b><span>Turn the hustle into a real business. From the block to the boardroom.</span></div></div>
-    </div>
-  </section>
-
-  <!-- START / BEGINNERS -->
-  <section style="padding-top:8px">
-    <div class="eye rv">Start Here</div>
-    <div class="h2 rv d1">New to all this? <i>Start from zero.</i></div>
-    <div class="sub rv d2">Credit from scratch — build it, repair it, and turn it into a real business. Step by step, nobody left behind.</div>
-    <div class="fimg rv" data-rotate><div class="badge">Start from zero</div>
-      <div class="fslide on"><img src="media/start-beginners.jpg" alt="Dyrique mentoring a young student"></div>
-      <div class="fslide"><img src="media/hero-camp.jpg" alt="Dyrique with students"></div>
-    </div>
-    <a class="bookme rv" href="get-fundable.html" target="_blank" rel="noopener">Get the Free 35 Fundable Tasks →</a>
-  </section>
-
-  <!-- CAR -->
-  <section style="padding-top:8px">
-    <div class="eye rv">Credit + Cars</div>
-    <div class="h2 rv d1">Need a car? <i>I got you.</i></div>
-    <div class="sub rv d2">I did it myself. On a free call I'll help you get approved, pick the right deal, and build your credit while you drive.</div>
-    <div class="fimg rv" data-rotate><div class="badge">I did it myself</div>
-      <div class="fslide on"><img src="media/car-dyrique.jpg" alt="Dyrique with his new car"></div>
-      <div class="fslide"><img src="media/car-golden.jpg" alt="Dyrique with his new Kia"></div>
-      <div class="fslide"><img src="media/car-2.jpg" alt="Dyrique with his new car"></div>
-    </div>
-    <a class="bookme rv" href="get-fundable.html" target="_blank" rel="noopener">Get the Free 35 Fundable Tasks →</a>
-    <div class="freeintro rv">Independent credit &amp; financing guidance — not a dealership or lender.</div>
-  </section>
-
-    <!-- SHOP -->
-  <section style="padding-top:8px">
-    <div class="eye rv">The Shop</div>
-    <div class="h2 rv d1">Everything, in <i>one place.</i></div>
-    <div class="sub rv d2">Grab a $19 ebook, a done-for-you build, a coaching session, or the whole 360 — buy it right now, pay in 4 at checkout.</div>
-    <a class="bookme rv" href="shop.html">🛒 Shop Everything →</a>
-  </section>
-
-<!-- SPEAKING / SCHOOLS -->
-  <section style="padding-top:8px">
-    <div class="eye rv">Speaking &amp; Schools</div>
-    <div class="h2 rv d1">Bring me to your <i>students.</i></div>
-    <div class="sub rv d2">Bring me in to teach your students, or book me to speak at your event — real talk on money, credit, and building something from nothing.</div>
-    <div class="fimg rv" data-rotate><div class="badge">Speaking &amp; Events</div>
-      <div class="fslide on"><img src="media/speak-event.jpg" alt="Dyrique at a speaking event"></div>
-      <div class="fslide"><img src="media/speak-2.jpg" alt="Dyrique at an event"></div>
-    </div>
-    <a class="bookme rv" href="shop.html">🎤 Book Me to Speak →</a>
-  </section>
-
-  <!-- FUNNELS -->
-  <section style="padding-top:8px">
-    <div class="eye rv">More ways in</div>
-    <div class="h2 rv d1">Or go <i>deeper.</i> 👇</div>
-    <div class="links">
-      <a class="ln feat rv" href="billionaires-club.html"><span class="emo">🏫</span><span class="t"><b>The Billionaires Club</b><span>Join the community — learn &amp; build together</span></span><span class="price">Join</span><span class="arr">→</span></a>
-      <a class="ln rv" href="shop.html"><span class="emo">🛒</span><span class="t"><b>Shop — Kits, Builds &amp; More</b><span>Ebooks $19+, builds, coaching &amp; speaking</span></span><span class="arr">→</span></a>
-      <a class="ln rv" href="https://buy.stripe.com/00w9AL0O4cSmc1hfJq4Ja0q"><span class="emo">🌐</span><span class="t"><b>Get a Website + Brand Built</b><span>Pro site, logo &amp; brand — done for you</span></span><span class="arr">→</span></a>
-      <a class="ln rv" href="fundable-tasks.html"><span class="emo">📦</span><span class="t"><b>Free: The 35 Fundable Tasks</b><span>The playbook, self-paced</span></span><span class="arr">→</span></a>
-    </div>
-    <!-- GOOGLE REVIEWS -->
-    <div class="greviews rv">
-      <div class="gtop">
-        <svg class="glogo" viewBox="0 0 48 48"><path fill="#4285F4" d="M45.1 24.5c0-1.6-.1-3.1-.4-4.5H24v8.5h11.8c-.5 2.7-2 5-4.4 6.6v5.5h7.1c4.1-3.8 6.6-9.4 6.6-16.1z"/><path fill="#34A853" d="M24 46c6 0 11-2 14.6-5.4l-7.1-5.5c-2 1.3-4.5 2.1-7.5 2.1-5.8 0-10.7-3.9-12.4-9.1H4.3v5.7C7.9 41 15.3 46 24 46z"/><path fill="#FBBC05" d="M11.6 28.1c-.5-1.3-.7-2.7-.7-4.1s.3-2.8.7-4.1v-5.7H4.3C2.8 17.1 2 20.4 2 24s.8 6.9 2.3 9.8l7.3-5.7z"/><path fill="#EA4335" d="M24 10.8c3.3 0 6.2 1.1 8.5 3.3l6.3-6.3C35 4.1 30 2 24 2 15.3 2 7.9 7 4.3 14.2l7.3 5.7c1.7-5.2 6.6-9.1 12.4-9.1z"/></svg>
-        <span class="gname">Dyrique Mendoza LLC on Google</span>
-      </div>
-      <div class="gstars">★ ★ ★ ★ ★</div>
-      <div class="gsub">Worked with me? A quick review helps the next young founder find us.</div>
-      <div class="gbtns">
-        <a class="gbtn solid" href="https://www.google.com/search?kgmid=/g/11zgs_0zlb&amp;q=Dyrique+Mendoza+L.L.C" target="_blank" rel="noopener">★ Leave a Review</a>
-        <a class="gbtn" href="https://www.google.com/search?kgmid=/g/11zgs_0zlb&amp;q=Dyrique+Mendoza+L.L.C" target="_blank" rel="noopener">See Us on Google</a>
-      </div>
-    </div>
-
-  </section>
-
-  <!-- FINAL CTA -->
-  <section class="finalcta rv">
-    <h2>Don't stay stuck. <i>Get in the right lane.</i></h2>
-    <p>One free call. We find where you are — and point you straight at your next move.</p>
-    <a class="fbtn" href="get-fundable.html" target="_blank" rel="noopener">Get the Free 35 Fundable Tasks →</a>
-    <div class="scarce"><span class="dot"></span>I only take a handful of free calls a week — grab yours</div>
-  </section>
-
-  <div class="foot">
-    <div class="line">"From the block to the boardroom."</div>
-    © 2026 Dyrique Mendoza LLC · Brickell, Miami
-  </div>
-</div>
-
-<a class="floatcta" id="floatcta" href="get-fundable.html" target="_blank" rel="noopener">Get the Free 35 Fundable Tasks →</a>
-
-<script>
-(function(){
-  // hero photo rotation
-  var slides=document.querySelectorAll('.hero .slides img');
-  if(slides.length>1){var si=0;setInterval(function(){slides[si].classList.remove('active');si=(si+1)%slides.length;slides[si].classList.add('active');},4500);}
-  // feature section photo rotations (car / speaking / beginners)
-  document.querySelectorAll('[data-rotate]').forEach(function(box){
-    var fs=box.querySelectorAll('.fslide'); if(fs.length<2)return;
-    var fi=0; setInterval(function(){fs[fi].classList.remove('on');fi=(fi+1)%fs.length;fs[fi].classList.add('on');},4200);
-  });
-  // floating CTA appears after scrolling past the hero, hides near the final CTA
-  var fc=document.getElementById('floatcta'), fin=document.querySelector('.finalcta');
-  if(fc){window.addEventListener('scroll',function(){
-    var pastHero=window.scrollY>560;
-    var atEnd=fin&&fin.getBoundingClientRect().top<window.innerHeight+40;
-    if(pastHero&&!atEnd){fc.classList.add('show');}else{fc.classList.remove('show');}
-  },{passive:true});}
-})();
-(function(){
-  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.14});
-  document.querySelectorAll('.rv').forEach(function(el){io.observe(el);});
-  // count-up stats
-  var cio=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;cio.unobserve(e.target);
-    var el=e.target,end=+el.dataset.count,t0=null;
-    function step(ts){if(!t0)t0=ts;var p=Math.min((ts-t0)/1100,1);el.textContent=Math.round((1-Math.pow(1-p,3))*end);if(p<1)requestAnimationFrame(step);}
-    requestAnimationFrame(step);});},{threshold:.5});
-  document.querySelectorAll('[data-count]').forEach(function(el){cio.observe(el);});
-})();
-</script>
+</main>
 </body>
 </html>
