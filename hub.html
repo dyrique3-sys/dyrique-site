@@ -4,75 +4,84 @@
 <meta charset="utf-8"><script async src="https://www.googletagmanager.com/gtag/js?id=G-CK3XS3T1F2"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-CK3XS3T1F2');</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Dyrique Mendoza — From the Block to the Boardroom</title>
-<meta name="description" content="Dyrique Mendoza — teaching the next generation to build wealth. Featured on 7News. Start here.">
+<meta name="description" content="Dyrique Mendoza — teaching the next generation to build wealth. Featured on 7News.">
 <meta property="og:title" content="Dyrique Mendoza">
 <meta property="og:image" content="og-image.jpg">
 <link rel="icon" href="favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;1,9..144,500;1,9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--navy:#12294A;--midnight:#0A1B30;--black:#060d18;--gold:#C6A15B;--gold2:#E7B23E;--cream:#F4EFE6;--muted:rgba(244,239,230,.58);--line:rgba(244,239,230,.12)}
+:root{--navy:#12294A;--midnight:#0A1B30;--gold:#C6A15B;--gold2:#E7B23E;--cream:#F4EFE6;--ink:#141821;--muted:#6b7480}
 *{margin:0;padding:0;box-sizing:border-box}
-body{font-family:'Inter',system-ui,sans-serif;background:
-  radial-gradient(900px 500px at 50% -5%,rgba(198,161,91,.14),transparent 60%),
-  linear-gradient(180deg,var(--midnight),var(--black));
-  background-attachment:fixed;color:var(--cream);-webkit-font-smoothing:antialiased;line-height:1.5;min-height:100vh}
+body{font-family:'Inter',system-ui,sans-serif;background:#d9dde2;color:var(--ink);-webkit-font-smoothing:antialiased;line-height:1.5;min-height:100vh}
 a{color:inherit;text-decoration:none}
-.wrap{max-width:400px;margin:0 auto;padding:56px 26px 48px;text-align:center}
+.wrap{max-width:420px;margin:0 auto;padding:16px 16px 48px}
 
-/* identity */
-.avatar{width:128px;height:128px;border-radius:50%;object-fit:cover;object-position:center 22%;margin:0 auto;display:block;border:1.5px solid rgba(198,161,91,.6);box-shadow:0 20px 60px rgba(0,0,0,.55)}
-.name{font-family:'Fraunces',serif;font-size:27px;font-weight:600;letter-spacing:.3px;margin-top:20px}
-.handle{font-size:13px;color:var(--muted);margin-top:4px}
-.tag{font-size:12px;letter-spacing:2.5px;text-transform:uppercase;color:var(--gold2);font-weight:600;margin-top:14px}
-.bio{font-size:14px;color:var(--muted);margin-top:12px;max-width:320px;margin-left:auto;margin-right:auto;line-height:1.55}
-.proof{display:inline-flex;align-items:center;gap:7px;margin-top:16px;padding:5px 13px;border:1px solid var(--line);border-radius:100px;font-size:10.5px;letter-spacing:1.5px;text-transform:uppercase;color:var(--cream)}
-.proof b{color:var(--gold2)}
+/* HERO CARD — full-bleed photo w/ name overlaid (Emma Grede style) */
+.hero{position:relative;width:100%;aspect-ratio:4/5;border-radius:26px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.28)}
+.hero img{width:100%;height:100%;object-fit:cover;object-position:center 30%}
+.hero .scrim{position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,16,28,.1) 0%,transparent 30%,transparent 55%,rgba(10,16,28,.78) 100%)}
+.hero .ic{position:absolute;top:14px;width:40px;height:40px;border-radius:50%;background:rgba(20,24,33,.45);backdrop-filter:blur(6px);display:flex;align-items:center;justify-content:center;color:#fff;font-size:17px}
+.hero .ic.l{left:14px}.hero .ic.r{right:14px}
+.hero .over{position:absolute;left:0;right:0;bottom:22px;text-align:center;padding:0 20px;color:#fff}
+.hero .nm{font-family:'Fraunces',serif;font-style:italic;font-weight:600;font-size:46px;line-height:.98;letter-spacing:.5px;text-shadow:0 3px 24px rgba(0,0,0,.5)}
 
-/* links — uniform, clean, premium */
-.links{margin-top:34px;display:flex;flex-direction:column;gap:13px}
-.btn{position:relative;display:block;padding:17px 20px;border:1px solid var(--line);border-radius:14px;background:rgba(244,239,230,.055);font-size:15px;font-weight:600;letter-spacing:.2px;transition:transform .2s ease,background .2s ease,border-color .2s ease}
-.btn:hover{transform:translateY(-2px);background:rgba(244,239,230,.1);border-color:rgba(198,161,91,.45)}
+/* bio + socials */
+.bio{text-align:center;color:#2a2f38;font-size:14px;margin:18px 10px 0;line-height:1.55}
+.bio b{color:var(--navy);font-weight:600}
+.socials{display:flex;justify-content:center;gap:24px;margin:16px 0 4px}
+.socials a{color:#2a2f38;transition:.2s}
+.socials a:hover{color:var(--gold);transform:translateY(-2px)}
+.socials svg{width:22px;height:22px;fill:currentColor;display:block}
+.verified{display:flex;align-items:center;justify-content:center;gap:6px;font-size:11px;color:var(--muted);margin-top:8px;letter-spacing:.3px}
+.verified .v{color:var(--gold2)}
+
+/* LINK BUTTONS — clean uniform (Linktree style) */
+.links{margin-top:22px;display:flex;flex-direction:column;gap:14px}
+.btn{display:flex;align-items:center;gap:14px;padding:16px 18px;background:#fff;border-radius:16px;box-shadow:0 6px 18px rgba(20,30,50,.08);transition:transform .18s ease,box-shadow .18s ease;position:relative}
+.btn:hover{transform:scale(1.015);box-shadow:0 12px 26px rgba(20,30,50,.14)}
 .btn:active{transform:scale(.99)}
-.btn.primary{background:linear-gradient(100deg,var(--gold),var(--gold2));color:var(--midnight);border-color:transparent;font-weight:700}
-.btn.primary:hover{filter:brightness(1.05);background:linear-gradient(100deg,var(--gold),var(--gold2))}
-.btn .sm{display:block;font-size:11.5px;font-weight:500;letter-spacing:.2px;color:var(--muted);margin-top:3px}
-.btn.primary .sm{color:rgba(10,27,48,.7)}
+.btn .thumb{width:46px;height:46px;border-radius:11px;object-fit:cover;flex-shrink:0;background:var(--navy)}
+.btn .thumb.e{display:flex;align-items:center;justify-content:center;font-size:22px;color:var(--gold2)}
+.btn .t{flex:1;text-align:center;font-weight:600;font-size:15px;color:var(--ink);padding-right:46px}
+.btn.primary{background:var(--navy)}
+.btn.primary .t{color:#fff}
+.btn.primary .thumb.e{background:rgba(255,255,255,.1)}
 
-/* socials */
-.socials{display:flex;justify-content:center;gap:18px;margin-top:32px}
-.socials a{width:44px;height:44px;border:1px solid var(--line);border-radius:50%;display:flex;align-items:center;justify-content:center;transition:.2s}
-.socials a:hover{transform:translateY(-3px);border-color:var(--gold);background:rgba(198,161,91,.12)}
-.socials svg{width:19px;height:19px;fill:var(--cream)}
-.socials a:hover svg{fill:var(--gold2)}
-
-.foot{margin-top:30px;font-size:11px;letter-spacing:.8px;color:var(--muted)}
-.foot .sig{font-family:'Fraunces',serif;font-style:italic;color:rgba(244,239,230,.75);font-size:13px;margin-bottom:6px}
+.foot{text-align:center;margin-top:30px;font-size:11px;color:var(--muted);letter-spacing:.4px}
+.foot .sig{font-family:'Fraunces',serif;font-style:italic;color:#3a4150;font-size:13px;margin-bottom:5px}
 </style>
 </head>
 <body>
 <main class="wrap">
 
-  <img class="avatar" src="media/hero-suit.jpg" alt="Dyrique Mendoza">
-  <h1 class="name">Dyrique Mendoza</h1>
-  <div class="handle">@dyrique.mendoza</div>
-  <div class="tag">From the block to the boardroom</div>
-  <p class="bio">Teaching the next generation to build wealth, credit &amp; real businesses — from Miami.</p>
-  <div class="proof"><b>★</b> As Seen on 7News</div>
+  <div class="hero">
+    <img src="media/hero-set.jpg" alt="Dyrique Mendoza">
+    <div class="scrim"></div>
+    <div class="ic l">✦</div>
+    <a class="ic r" href="https://dyriquemendoza.com" aria-label="Website">↗</a>
+    <div class="over">
+      <div class="nm">Dyrique Mendoza</div>
+    </div>
+  </div>
 
-  <nav class="links">
-    <a class="btn primary" href="billionaires-club.html">Join The Billionaires Club<span class="sm">Free business academy for the next generation</span></a>
-    <a class="btn" href="get-fundable.html">Get the Free 35 Fundable Tasks<span class="sm">The exact steps to get fundable</span></a>
-    <a class="btn" href="shop.html">Shop — Kits, Builds &amp; Programs<span class="sm">Ebooks, websites, coaching &amp; more</span></a>
-    <a class="btn" href="contact.html">Work With Me<span class="sm">Book a call — let's build</span></a>
-  </nav>
+  <p class="bio">Teaching the next generation to build wealth, credit &amp; real businesses. <b>Founder, Dyrique Mendoza LLC</b> · Miami.</p>
 
-  <nav class="socials" aria-label="Social links">
+  <div class="socials">
     <a href="https://instagram.com/dyrique.mendoza" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.9.07 1.2.06 1.8.25 2.2.42.56.22.96.48 1.38.9.42.42.68.82.9 1.38.17.4.36 1 .42 2.2.07 1.3.07 1.7.07 4.9s0 3.6-.07 4.9c-.06 1.2-.25 1.8-.42 2.2a3.7 3.7 0 01-.9 1.38 3.7 3.7 0 01-1.38.9c-.4.17-1 .36-2.2.42-1.3.07-1.7.07-4.9.07s-3.6 0-4.9-.07c-1.2-.06-1.8-.25-2.2-.42a3.7 3.7 0 01-1.38-.9 3.7 3.7 0 01-.9-1.38c-.17-.4-.36-1-.42-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.07-4.9c.06-1.2.25-1.8.42-2.2.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.4-.17 1-.36 2.2-.42C8.4 2.2 8.8 2.2 12 2.2m0 1.98c-3.15 0-3.52.01-4.76.07-.9.04-1.38.2-1.7.32-.43.17-.74.37-1.06.69-.32.32-.52.63-.69 1.06-.12.32-.28.8-.32 1.7-.06 1.24-.07 1.6-.07 4.76s.01 3.52.07 4.76c.04.9.2 1.38.32 1.7.17.43.37.74.69 1.06.32.32.63.52 1.06.69.32.12.8.28 1.7.32 1.24.06 1.6.07 4.76.07s3.52-.01 4.76-.07c.9-.04 1.38-.2 1.7-.32.43-.17.74-.37 1.06-.69.32-.32.52-.63.69-1.06.12-.32.28-.8.32-1.7.06-1.24.07-1.6.07-4.76s-.01-3.52-.07-4.76c-.04-.9-.2-1.38-.32-1.7a2.86 2.86 0 00-.69-1.06 2.86 2.86 0 00-1.06-.69c-.32-.12-.8-.28-1.7-.32-1.24-.06-1.6-.07-4.76-.07m0 3.37a4.45 4.45 0 110 8.9 4.45 4.45 0 010-8.9m0 7.34a2.89 2.89 0 100-5.78 2.89 2.89 0 000 5.78m5.67-7.56a1.04 1.04 0 11-2.08 0 1.04 1.04 0 012.08 0"/></svg></a>
+    <a href="https://tiktok.com/@dyriquemendoza" target="_blank" rel="noopener" aria-label="TikTok"><svg viewBox="0 0 24 24"><path d="M16.6 5.82a4.28 4.28 0 01-1.06-2.82h-3.3v12.86a2.59 2.59 0 01-2.59 2.59 2.59 2.59 0 010-5.18c.27 0 .53.04.78.12V9.9a5.9 5.9 0 00-.78-.05 5.89 5.89 0 105.89 5.89V9.01a7.54 7.54 0 004.4 1.41V7.12a4.28 4.28 0 01-3.34-1.3"/></svg></a>
     <a href="https://youtube.com/@DyriqueMendoza" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24"><path d="M23.5 6.2a3 3 0 00-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 00.5 6.2 31 31 0 000 12a31 31 0 00.5 5.8 3 3 0 002.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 002.1-2.1A31 31 0 0024 12a31 31 0 00-.5-5.8M9.6 15.6V8.4l6.3 3.6-6.3 3.6"/></svg></a>
     <a href="https://linkedin.com/in/dyrique-mendoza-20547b241" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.42v1.56h.05c.47-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 110-4.13 2.06 2.06 0 010 4.13M7.12 20.45H3.55V9h3.57v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.22.79 24 1.77 24h20.45c.98 0 1.78-.78 1.78-1.73V1.73C24 .77 23.2 0 22.22 0"/></svg></a>
-    <a href="https://tiktok.com/@dyriquemendoza" target="_blank" rel="noopener" aria-label="TikTok"><svg viewBox="0 0 24 24"><path d="M16.6 5.82a4.28 4.28 0 01-1.06-2.82h-3.3v12.86a2.59 2.59 0 01-2.59 2.59 2.59 2.59 0 010-5.18c.27 0 .53.04.78.12V9.9a5.9 5.9 0 00-.78-.05 5.89 5.89 0 105.89 5.89V9.01a7.54 7.54 0 004.4 1.41V7.12a4.28 4.28 0 01-3.34-1.3"/></svg></a>
-  </nav>
+    <a href="https://dyriquemendoza.com" target="_blank" rel="noopener" aria-label="Website"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 100 20 10 10 0 000-20m6.9 6h-2.95a15.6 15.6 0 00-1.38-3.56A8.03 8.03 0 0118.9 8M12 4.04c.83 1.2 1.48 2.53 1.91 3.96h-3.82c.43-1.43 1.08-2.76 1.91-3.96M4.26 14a7.8 7.8 0 010-4h3.38a16.5 16.5 0 000 4M5.1 16h2.95c.3 1.27.76 2.47 1.38 3.56A8 8 0 015.1 16m2.95-8H5.1a8 8 0 014.33-3.56A15.6 15.6 0 008.05 8M12 19.96c-.83-1.2-1.48-2.53-1.91-3.96h3.82c-.43 1.43-1.08 2.76-1.91 3.96M14.37 14H9.63a14.7 14.7 0 010-4h4.74a14.7 14.7 0 010 4m.58 5.56c.62-1.09 1.08-2.29 1.38-3.56h2.95a8 8 0 01-4.33 3.56M16.36 14a16.5 16.5 0 000-4h3.38a7.8 7.8 0 010 4z"/></svg></a>
+  </div>
+  <div class="verified"><span class="v">★</span> Featured on 7News</div>
+
+  <div class="links">
+    <a class="btn primary" href="billionaires-club.html"><span class="thumb e">👑</span><span class="t">Join The Billionaires Club</span></a>
+    <a class="btn" href="get-fundable.html"><span class="thumb e">🎁</span><span class="t">Free: The 35 Fundable Tasks</span></a>
+    <a class="btn" href="shop.html"><span class="thumb e">🛒</span><span class="t">Shop — Kits, Builds &amp; Programs</span></a>
+    <a class="btn" href="contact.html"><span class="thumb e">🤝</span><span class="t">Work With Me</span></a>
+  </div>
 
   <footer class="foot">
     <div class="sig">"From the block to the boardroom."</div>
