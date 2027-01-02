@@ -50,6 +50,21 @@ a{color:inherit;text-decoration:none}
 
 .foot{text-align:center;margin-top:30px;font-size:11px;color:var(--muted);letter-spacing:.4px}
 .foot .sig{font-family:'Fraunces',serif;font-style:italic;color:#3a4150;font-size:13px;margin-bottom:5px}
+
+/* SHOWCASE swipe strips */
+.showcase{margin-top:30px}
+.showcase h3{font-family:'Fraunces',serif;font-style:italic;font-weight:600;font-size:21px;color:var(--navy);text-align:center;margin-bottom:2px}
+.showcase .sub{text-align:center;font-size:11.5px;color:var(--muted);margin-bottom:13px}
+.rail{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;padding:4px 16px 12px;margin:0 -16px;scrollbar-width:none}
+.rail::-webkit-scrollbar{display:none}
+.scard{flex:0 0 auto;width:152px;aspect-ratio:4/5;border-radius:16px;overflow:hidden;position:relative;scroll-snap-align:start;box-shadow:0 6px 18px rgba(20,30,50,.12);transition:transform .2s ease,box-shadow .2s ease;background:var(--navy)}
+.scard:hover,.scard:active{transform:scale(1.045);box-shadow:0 14px 30px rgba(20,30,50,.22)}
+.scard img{width:100%;height:100%;object-fit:cover;display:block}
+.scard .cap{position:absolute;inset:auto 0 0 0;padding:24px 10px 9px;background:linear-gradient(transparent,rgba(10,16,28,.86))}
+.scard .cap b{font-family:'Fraunces',serif;color:#fff;font-size:13px;display:block;line-height:1.12}
+.scard .cap span{font-size:10px;color:var(--gold2);letter-spacing:.02em}
+.showcase .more{display:block;text-align:center;font-size:12.5px;font-weight:600;color:var(--navy);margin-top:6px}
+.showcase .more:hover{color:var(--gold)}
 </style>
 </head>
 <body>
@@ -82,6 +97,32 @@ a{color:inherit;text-decoration:none}
     <a class="btn" href="shop.html"><span class="thumb e">🛒</span><span class="t">Shop — Kits, Builds &amp; Programs</span></a>
     <a class="btn" href="lets-build.html"><span class="thumb e">🤝</span><span class="t">Work With Me</span></a>
   </div>
+
+  <section class="showcase">
+    <h3>Brands we&rsquo;ve built</h3>
+    <div class="sub">Swipe &rarr; what your brand could look like</div>
+    <div class="rail">
+      <a class="scard" href="https://prettygirlambition.com" target="_blank" rel="noopener"><img src="media/case-pga.jpg" alt="Pretty Girl Ambition build"><div class="cap"><b>Pretty Girl Ambition</b><span>Book brand</span></div></a>
+      <div class="scard"><img src="media/case-dm.jpg" alt="Dyrique Mendoza build"><div class="cap"><b>Dyrique Mendoza</b><span>Personal brand</span></div></div>
+      <div class="scard"><img src="media/case-elev8.jpg" alt="Elev8tide build"><div class="cap"><b>Elev8tide</b><span>Wellness + funnel</span></div></div>
+      <div class="scard"><img src="media/case-raindrip.jpg" alt="Rain Drip build"><div class="cap"><b>Rain Drip</b><span>Retail</span></div></div>
+    </div>
+    <a class="more" href="https://calendly.com/dyrique3/new-meeting" target="_blank" rel="noopener">Want one like this? Book a free call &rarr;</a>
+  </section>
+
+  <section class="showcase">
+    <h3>Catch me speaking</h3>
+    <div class="sub">Bring me to your stage</div>
+    <div class="rail">
+      <div class="scard"><img src="proof_img/ewe_philly_keynote.jpg" alt="Keynote on stage"><div class="cap"><b>Keynote</b><span>Live audience</span></div></div>
+      <div class="scard"><img src="proof_img/stage_8E9179D5-6388-4949-B815-87FCE033A1FF.jpg" alt="On stage"><div class="cap"><b>On stage</b><span>Speaking</span></div></div>
+      <div class="scard"><img src="proof_img/ewe_wwr_seminar.jpg" alt="Seminar"><div class="cap"><b>Seminar</b><span>Teaching the room</span></div></div>
+      <div class="scard"><img src="proof_img/ewe_philly_ceo.jpg" alt="Speaking engagement"><div class="cap"><b>Speaking</b><span>Panel</span></div></div>
+      <div class="scard"><img src="proof_img/stage_8FF452C9-5C8A-4D1C-8D58-886D7D794189.jpg" alt="On stage"><div class="cap"><b>On stage</b><span>Community</span></div></div>
+      <div class="scard"><img src="proof_img/stage_A4DB2530-0704-441F-8596-BCD7D979D49C.jpg" alt="On stage"><div class="cap"><b>On stage</b><span>Event</span></div></div>
+    </div>
+    <a class="more" href="https://calendly.com/dyrique3/new-meeting" target="_blank" rel="noopener">Book me to speak &rarr;</a>
+  </section>
 
   <footer class="foot">
     <div class="sig">"From the block to the boardroom."</div>
